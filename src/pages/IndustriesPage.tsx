@@ -23,14 +23,14 @@ export function IndustriesPage() {
 
         <div className="relative z-10 mx-auto max-w-7xl px-5 sm:px-8">
           <RevealBlock>
-            <div className="mb-5 inline-flex items-center gap-2.5 font-mono text-[11px] uppercase tracking-[0.22em] text-[#78A9FF]">
-              <span className="h-1.5 w-1.5 rounded-full bg-[#78E2D0]" aria-hidden="true" />
+            <div className="mb-5 inline-flex items-center gap-2.5 font-mono text-[11px] uppercase tracking-[0.22em] text-[#5BC0DE]">
+              <span className="h-1.5 w-1.5 rounded-full bg-[#D97706]" aria-hidden="true" />
               <span>Industries We Serve</span>
             </div>
-            <h1 className="max-w-4xl font-display text-4xl font-bold leading-[1.08] tracking-[-0.035em] text-[#F4F6FA] sm:text-6xl">
+            <h1 className="max-w-4xl font-display text-4xl font-bold leading-[1.08] tracking-[-0.035em] text-[#F4D6B0] sm:text-6xl">
               Technology For Different Industries. Solutions For Different Challenges.
             </h1>
-            <p className="mt-6 max-w-2xl text-base leading-relaxed text-[#9AA3B5] sm:text-lg">
+            <p className="mt-6 max-w-2xl text-base leading-relaxed text-[#F4D6B0]/80 sm:text-lg">
               Every sector operates with distinct workflows, compliance expectations, and user
               needs. Explore how NORAM structures digital solutions around specific industry
               realities.
@@ -43,9 +43,9 @@ export function IndustriesPage() {
               <a
                 key={ind.id}
                 href={`#${ind.id}`}
-                className="rounded-full border border-white/10 bg-[#0B0E16] px-3.5 py-1.5 text-xs text-[#CBD5E1] transition-colors hover:border-[#4F8CFF]/50 hover:text-white"
+                className="rounded-full border border-[#3A506B] bg-[#1C2541] px-3.5 py-1.5 text-xs text-[#F4D6B0] transition-colors hover:border-[#5BC0DE] hover:text-[#5BC0DE]"
               >
-                <span className="mr-1.5 font-mono text-[10px] text-[#78A9FF]">{ind.index}</span>
+                <span className="mr-1.5 font-mono text-[10px] text-[#5BC0DE]">{ind.index}</span>
                 {ind.name}
               </a>
             ))}
@@ -63,19 +63,19 @@ export function IndustriesPage() {
                   <div className="grid grid-cols-1 gap-8 lg:grid-cols-12">
                     <div className="flex flex-col justify-between lg:col-span-5">
                       <div>
-                        <span className="font-mono text-xs font-medium tracking-[0.2em] text-[#78E2D0]">
+                        <span className="font-mono text-xs font-medium tracking-[0.2em] text-[#D97706]">
                           INDUSTRY // {industry.index}
                         </span>
-                        <h2 className="mt-3 font-display text-2xl font-semibold text-[#F4F6FA] sm:text-3xl">
+                        <h2 className="mt-3 font-display text-2xl font-semibold text-[#F4D6B0] sm:text-3xl">
                           {industry.name}
                         </h2>
-                        <p className="mt-3 text-sm leading-relaxed text-[#9AA3B5] sm:text-base">
+                        <p className="mt-3 text-sm leading-relaxed text-[#F4D6B0]/80 sm:text-base">
                           {industry.introduction}
                         </p>
                       </div>
 
-                      <div className="mt-6 pt-6 border-t border-white/[0.07]">
-                        <p className="font-mono text-[10px] uppercase tracking-[0.2em] text-[#646D82]">
+                      <div className="mt-6 pt-6 border-t border-[#3A506B]">
+                        <p className="font-mono text-[10px] uppercase tracking-[0.2em] text-[#5BC0DE]">
                           Applicable NORAM Services
                         </p>
                         <div className="mt-3 flex flex-wrap gap-2">
@@ -86,10 +86,10 @@ export function IndustriesPage() {
                               <Link
                                 key={slug}
                                 to={srv.path}
-                                className="inline-flex items-center gap-1.5 rounded-full border border-white/12 bg-white/[0.04] px-3 py-1.5 text-xs text-[#F4F6FA] transition-colors hover:border-[#4F8CFF]/50 hover:bg-[#4F8CFF]/10"
+                                className="inline-flex items-center gap-1.5 rounded-full border border-[#3A506B] bg-[#0B132B] px-3 py-1.5 text-xs text-[#F4D6B0] transition-colors hover:border-[#5BC0DE] hover:text-[#5BC0DE]"
                               >
                                 <span>{srv.shortTitle}</span>
-                                <ArrowRight className="h-3 w-3 text-[#78A9FF]" aria-hidden="true" />
+                                <ArrowRight className="h-3 w-3 text-[#5BC0DE]" aria-hidden="true" />
                               </Link>
                             );
                           })}
@@ -98,15 +98,15 @@ export function IndustriesPage() {
                     </div>
 
                     <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:col-span-7">
-                      <div className="rounded-xl border border-white/[0.07] bg-[#090B11] p-5">
-                        <h3 className="font-mono text-[11px] uppercase tracking-[0.18em] text-[#78A9FF]">
+                      <div className="rounded-xl border border-[#3A506B] bg-[#0B132B] p-5">
+                        <h3 className="font-mono text-[11px] uppercase tracking-[0.18em] text-[#5BC0DE]">
                           Common Digital Challenges
                         </h3>
                         <ul className="mt-4 space-y-3">
                           {industry.challenges.map((ch) => (
-                            <li key={ch} className="flex items-start gap-2.5 text-sm text-[#CBD5E1]">
+                            <li key={ch} className="flex items-start gap-2.5 text-sm text-[#F4D6B0]/90">
                               <CheckCircle2
-                                className="mt-0.5 h-4 w-4 shrink-0 text-[#4F8CFF]"
+                                className="mt-0.5 h-4 w-4 shrink-0 text-[#5BC0DE]"
                                 aria-hidden="true"
                               />
                               <span>{ch}</span>
@@ -115,16 +115,16 @@ export function IndustriesPage() {
                         </ul>
                       </div>
 
-                      <div className="rounded-xl border border-white/[0.07] bg-[#090B11] p-5 flex flex-col justify-between">
+                      <div className="rounded-xl border border-[#3A506B] bg-[#0B132B] p-5 flex flex-col justify-between">
                         <div>
-                          <h3 className="font-mono text-[11px] uppercase tracking-[0.18em] text-[#78E2D0]">
+                          <h3 className="font-mono text-[11px] uppercase tracking-[0.18em] text-[#D97706]">
                             Technology Opportunities
                           </h3>
                           <ul className="mt-4 space-y-3">
                             {industry.opportunities.map((opp) => (
-                              <li key={opp} className="flex items-start gap-2.5 text-sm text-[#9AA3B5]">
+                              <li key={opp} className="flex items-start gap-2.5 text-sm text-[#F4D6B0]/85">
                                 <Sparkles
-                                  className="mt-0.5 h-4 w-4 shrink-0 text-[#78E2D0]"
+                                  className="mt-0.5 h-4 w-4 shrink-0 text-[#D97706]"
                                   aria-hidden="true"
                                 />
                                 <span>{opp}</span>
@@ -133,7 +133,7 @@ export function IndustriesPage() {
                           </ul>
                         </div>
 
-                        <div className="mt-6 pt-4 border-t border-white/[0.06]">
+                        <div className="mt-6 pt-4 border-t border-[#3A506B]">
                           <MagneticButton
                             to="/contact"
                             variant="secondary"

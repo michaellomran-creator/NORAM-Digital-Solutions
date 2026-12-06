@@ -64,12 +64,12 @@ export function AboutPage() {
 
         <div className="relative z-10 mx-auto max-w-7xl px-5 sm:px-8">
           <RevealBlock>
-            <div className="mb-5 inline-flex items-center gap-2.5 font-mono text-[11px] uppercase tracking-[0.22em] text-[#78A9FF]">
-              <span className="h-1.5 w-1.5 rounded-full bg-[#78E2D0]" aria-hidden="true" />
+            <div className="mb-5 inline-flex items-center gap-2.5 font-mono text-[11px] uppercase tracking-[0.22em] text-[#5BC0DE]">
+              <span className="h-1.5 w-1.5 rounded-full bg-[#D97706]" aria-hidden="true" />
               <span>About NORAM</span>
             </div>
 
-            <h1 className="max-w-4xl font-display text-4xl font-bold leading-[1.08] tracking-[-0.035em] text-[#F4F6FA] sm:text-6xl">
+            <h1 className="max-w-4xl font-display text-4xl font-bold leading-[1.08] tracking-[-0.035em] text-[#F4D6B0] sm:text-6xl">
               Technology With Purpose. Solutions With Impact.
             </h1>
           </RevealBlock>
@@ -81,8 +81,8 @@ export function AboutPage() {
         <div className="mx-auto max-w-7xl px-5 sm:px-8">
           <div className="grid grid-cols-1 gap-12 lg:grid-cols-12 lg:gap-16">
             <div className="lg:col-span-7">
-              <RevealBlock className="space-y-6 text-base leading-relaxed text-[#9AA3B5] sm:text-lg">
-                <p className="text-xl font-medium leading-relaxed text-[#F4F6FA] sm:text-2xl">
+              <RevealBlock className="space-y-6 text-base leading-relaxed text-[#F4D6B0]/80 sm:text-lg">
+                <p className="text-xl font-medium leading-relaxed text-[#F4D6B0] sm:text-2xl">
                   NORAM DIGITAL SOLUTIONS brings together software development, digital design,
                   modern technologies, and strategic thinking to help organizations navigate an
                   increasingly digital world.
@@ -112,7 +112,7 @@ export function AboutPage() {
             <div className="lg:col-span-5">
               <RevealBlock delay={0.1}>
                 <SpotlightCard className="p-7 sm:p-8">
-                  <span className="font-mono text-[10px] uppercase tracking-[0.22em] text-[#78E2D0]">
+                  <span className="font-mono text-[10px] uppercase tracking-[0.22em] text-[#D97706]">
                     Operating Philosophy
                   </span>
                   <div className="mt-6 space-y-5">
@@ -132,12 +132,12 @@ export function AboutPage() {
                     ].map((pillar) => (
                       <div
                         key={pillar.label}
-                        className="rounded-xl border border-white/[0.07] bg-[#090B11] p-4"
+                        className="rounded-xl border border-[#3A506B] bg-[#0B132B] p-4"
                       >
-                        <div className="font-display text-sm font-semibold text-[#F4F6FA]">
+                        <div className="font-display text-sm font-semibold text-[#F4D6B0]">
                           {pillar.label}
                         </div>
-                        <p className="mt-1.5 text-xs leading-relaxed text-[#9AA3B5]">
+                        <p className="mt-1.5 text-xs leading-relaxed text-[#F4D6B0]/80">
                           {pillar.text}
                         </p>
                       </div>
@@ -151,15 +151,15 @@ export function AboutPage() {
       </section>
 
       {/* Mission & Vision */}
-      <section className="relative border-y border-white/[0.06] bg-[#080A0F] py-20 sm:py-28">
+      <section className="relative border-y border-[#3A506B] bg-[#1C2541]/45 py-20 sm:py-28">
         <div className="mx-auto max-w-7xl px-5 sm:px-8">
           <div className="grid grid-cols-1 gap-6 md:grid-cols-2">
             <RevealBlock>
               <SpotlightCard className="h-full p-8 sm:p-10">
-                <span className="font-mono text-[11px] uppercase tracking-[0.22em] text-[#78A9FF]">
+                <span className="font-mono text-[11px] uppercase tracking-[0.22em] text-[#5BC0DE]">
                   Our Mission
                 </span>
-                <h2 className="mt-4 font-display text-2xl font-semibold leading-snug text-[#F4F6FA] sm:text-3xl">
+                <h2 className="mt-4 font-display text-2xl font-semibold leading-snug text-[#F4D6B0] sm:text-3xl">
                   To create meaningful digital solutions through technology, creativity, and
                   thoughtful engineering.
                 </h2>
@@ -168,10 +168,10 @@ export function AboutPage() {
 
             <RevealBlock delay={0.08}>
               <SpotlightCard className="h-full p-8 sm:p-10">
-                <span className="font-mono text-[11px] uppercase tracking-[0.22em] text-[#78E2D0]">
+                <span className="font-mono text-[11px] uppercase tracking-[0.22em] text-[#D97706]">
                   Our Vision
                 </span>
-                <h2 className="mt-4 font-display text-2xl font-semibold leading-snug text-[#F4F6FA] sm:text-3xl">
+                <h2 className="mt-4 font-display text-2xl font-semibold leading-snug text-[#F4D6B0] sm:text-3xl">
                   To become a trusted technology partner recognized for building innovative,
                   dependable, and impactful digital solutions.
                 </h2>
@@ -194,11 +194,11 @@ export function AboutPage() {
             {coreValues.map((value, idx) => (
               <RevealBlock key={value.title} delay={idx * 0.04}>
                 <SpotlightCard className="h-full p-6 sm:p-7">
-                  <span className="font-mono text-xs text-[#78A9FF]">{value.index}</span>
-                  <h3 className="mt-3 font-display text-xl font-semibold text-[#F4F6FA]">
+                  <span className="font-mono text-xs text-[#5BC0DE]">{value.index}</span>
+                  <h3 className="mt-3 font-display text-xl font-semibold text-[#F4D6B0]">
                     {value.title}
                   </h3>
-                  <p className="mt-2.5 text-sm leading-relaxed text-[#9AA3B5]">
+                  <p className="mt-2.5 text-sm leading-relaxed text-[#F4D6B0]/80">
                     {value.description}
                   </p>
                 </SpotlightCard>

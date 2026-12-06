@@ -58,18 +58,18 @@ export function SectionHeading({
   return (
     <RevealBlock className={`${isCenter ? 'mx-auto max-w-3xl text-center' : 'max-w-3xl'} ${className}`}>
       <div
-        className={`mb-4 inline-flex items-center gap-2.5 font-mono text-[11px] font-medium uppercase tracking-[0.22em] text-[#78A9FF] ${
+        className={`mb-4 inline-flex items-center gap-2.5 font-mono text-[11px] font-medium uppercase tracking-[0.22em] text-[#5BC0DE] ${
           isCenter ? 'justify-center' : ''
         }`}
       >
-        <span className="h-1.5 w-1.5 rounded-full bg-[#78E2D0]" aria-hidden="true" />
+        <span className="h-1.5 w-1.5 rounded-full bg-[#D97706]" aria-hidden="true" />
         <span>{label}</span>
       </div>
-      <h2 className="font-display text-3xl font-semibold leading-[1.12] tracking-[-0.03em] text-[#F4F6FA] sm:text-4xl lg:text-[2.75rem]">
+      <h2 className="font-display text-3xl font-semibold leading-[1.12] tracking-[-0.03em] text-[#F4D6B0] sm:text-4xl lg:text-[2.75rem]">
         {title}
       </h2>
       {subtitle && (
-        <p className="mt-4 text-base leading-relaxed text-[#9AA3B5] sm:text-lg">
+        <p className="mt-4 text-base leading-relaxed text-[#F4D6B0]/80 sm:text-lg">
           {subtitle}
         </p>
       )}
@@ -100,11 +100,7 @@ export function SpotlightCard({ children, className = '' }: SpotlightCardProps) 
     >
       <div
         aria-hidden="true"
-        className="pointer-events-none absolute -inset-px opacity-0 transition-opacity duration-500 group-hover:opacity-100"
-        style={{
-          background:
-            'radial-gradient(420px circle at var(--spot-x, 50%) var(--spot-y, 50%), rgba(79, 140, 255, 0.14), transparent 65%)',
-        }}
+        className="pointer-events-none absolute inset-0 bg-[#5BC0DE]/[0.04] opacity-0 transition-opacity duration-500 group-hover:opacity-100"
       />
       <div className="relative z-10 h-full">{children}</div>
     </div>

@@ -34,14 +34,14 @@ export function PortfolioPage() {
 
         <div className="relative z-10 mx-auto max-w-7xl px-5 sm:px-8">
           <RevealBlock>
-            <div className="mb-5 inline-flex items-center gap-2.5 font-mono text-[11px] uppercase tracking-[0.22em] text-[#78A9FF]">
-              <span className="h-1.5 w-1.5 rounded-full bg-[#78E2D0]" aria-hidden="true" />
+            <div className="mb-5 inline-flex items-center gap-2.5 font-mono text-[11px] uppercase tracking-[0.22em] text-[#5BC0DE]">
+              <span className="h-1.5 w-1.5 rounded-full bg-[#D97706]" aria-hidden="true" />
               <span>Selected Work</span>
             </div>
-            <h1 className="max-w-4xl font-display text-4xl font-bold leading-[1.08] tracking-[-0.035em] text-[#F4F6FA] sm:text-6xl">
+            <h1 className="max-w-4xl font-display text-4xl font-bold leading-[1.08] tracking-[-0.035em] text-[#F4D6B0] sm:text-6xl">
               Ideas Into Digital Experiences.
             </h1>
-            <p className="mt-6 max-w-2xl text-base leading-relaxed text-[#9AA3B5] sm:text-lg">
+            <p className="mt-6 max-w-2xl text-base leading-relaxed text-[#F4D6B0]/80 sm:text-lg">
               Focused digital systems and web experiences engineered for clarity, usability, and
               dependable day-to-day operation.
             </p>
@@ -58,8 +58,8 @@ export function PortfolioPage() {
                   onClick={() => setSelectedCategory(category)}
                   className={`rounded-full border px-4 py-2 text-xs font-medium transition-colors cursor-pointer ${
                     active
-                      ? 'border-[#4F8CFF]/60 bg-[#4F8CFF]/15 text-white'
-                      : 'border-white/10 bg-[#0C0F17] text-[#9AA3B5] hover:text-white'
+                      ? 'border-[#5BC0DE] bg-[#5BC0DE]/15 text-[#F4D6B0]'
+                      : 'border-[#3A506B] bg-[#1C2541] text-[#F4D6B0]/75 hover:border-[#5BC0DE] hover:text-[#F4D6B0]'
                   }`}
                 >
                   {category}
@@ -78,33 +78,33 @@ export function PortfolioPage() {
               <article id={project.slug} className="scroll-mt-28">
                 <SpotlightCard className="overflow-hidden">
                   <div className="grid grid-cols-1 lg:grid-cols-12">
-                    <div className="min-h-[320px] border-b border-white/[0.08] lg:col-span-6 lg:min-h-[460px] lg:border-b-0 lg:border-r">
+                    <div className="min-h-[320px] border-b border-[#3A506B] lg:col-span-6 lg:min-h-[460px] lg:border-b-0 lg:border-r">
                       <ProjectMockup project={project} />
                     </div>
 
                     <div className="flex flex-col justify-between p-6 sm:p-10 lg:col-span-6">
                       <div>
-                        <span className="inline-flex items-center rounded-full border border-[#4F8CFF]/30 bg-[#4F8CFF]/10 px-3 py-1 font-mono text-[10px] uppercase tracking-[0.18em] text-[#78A9FF]">
+                        <span className="inline-flex items-center rounded-full border border-[#5BC0DE] bg-[#0B132B] px-3 py-1 font-mono text-[10px] uppercase tracking-[0.18em] text-[#5BC0DE]">
                           {project.categoryLabel}
                         </span>
 
-                        <h2 className="mt-5 font-display text-2xl font-semibold text-[#F4F6FA] sm:text-3xl">
+                        <h2 className="mt-5 font-display text-2xl font-semibold text-[#F4D6B0] sm:text-3xl">
                           {project.title}
                         </h2>
 
-                        <p className="mt-4 text-sm leading-relaxed text-[#9AA3B5] sm:text-base">
+                        <p className="mt-4 text-sm leading-relaxed text-[#F4D6B0]/80 sm:text-base">
                           {project.description}
                         </p>
 
                         <div className="mt-6">
-                          <h3 className="font-mono text-[10px] uppercase tracking-[0.2em] text-[#646D82]">
+                          <h3 className="font-mono text-[10px] uppercase tracking-[0.2em] text-[#5BC0DE]">
                             Architectural Highlights
                           </h3>
                           <ul className="mt-3 space-y-2.5">
                             {project.highlights.map((item) => (
-                              <li key={item} className="flex items-start gap-2.5 text-sm text-[#CBD5E1]">
+                              <li key={item} className="flex items-start gap-2.5 text-sm text-[#F4D6B0]/90">
                                 <CheckCircle2
-                                  className="mt-0.5 h-4 w-4 shrink-0 text-[#78E2D0]"
+                                  className="mt-0.5 h-4 w-4 shrink-0 text-[#D97706]"
                                   aria-hidden="true"
                                 />
                                 <span>{item}</span>
@@ -114,14 +114,14 @@ export function PortfolioPage() {
                         </div>
 
                         <div className="mt-6">
-                          <h3 className="font-mono text-[10px] uppercase tracking-[0.2em] text-[#646D82]">
+                          <h3 className="font-mono text-[10px] uppercase tracking-[0.2em] text-[#5BC0DE]">
                             Technology Stack
                           </h3>
                           <div className="mt-3 flex flex-wrap gap-2">
                             {project.technologies.map((tech) => (
                               <span
                                 key={tech}
-                                className="rounded-md border border-white/10 bg-white/[0.03] px-2.5 py-1 font-mono text-[11px] text-[#CBD5E1]"
+                                className="rounded-md border border-[#3A506B] bg-[#0B132B] px-2.5 py-1 font-mono text-[11px] text-[#F4D6B0]/90"
                               >
                                 {tech}
                               </span>
@@ -130,9 +130,9 @@ export function PortfolioPage() {
                         </div>
                       </div>
 
-                      <div className="mt-8 space-y-4 border-t border-white/[0.08] pt-6">
-                        <div className="flex items-start gap-2.5 rounded-xl border border-white/[0.06] bg-white/[0.02] px-3.5 py-2.5 text-xs text-[#9AA3B5]">
-                          <Info className="mt-0.5 h-3.5 w-3.5 shrink-0 text-[#4F8CFF]" aria-hidden="true" />
+                      <div className="mt-8 space-y-4 border-t border-[#3A506B] pt-6">
+                        <div className="flex items-start gap-2.5 rounded-xl border border-[#3A506B] bg-[#0B132B] px-3.5 py-2.5 text-xs text-[#F4D6B0]/80">
+                          <Info className="mt-0.5 h-3.5 w-3.5 shrink-0 text-[#5BC0DE]" aria-hidden="true" />
                           <span>{project.statusNote}</span>
                         </div>
 
@@ -145,7 +145,7 @@ export function PortfolioPage() {
                               href={project.liveUrl}
                               target="_blank"
                               rel="noopener noreferrer"
-                              className="inline-flex items-center gap-1.5 text-sm font-medium text-[#78E2D0] hover:underline"
+                              className="inline-flex items-center gap-1.5 text-sm font-medium text-[#5BC0DE] hover:underline"
                             >
                               <span>Visit Live Project</span>
                               <ArrowUpRight className="h-4 w-4" aria-hidden="true" />

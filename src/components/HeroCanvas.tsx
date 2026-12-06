@@ -15,7 +15,7 @@ export function HeroCanvas() {
     const isMobile = width < 768;
 
     const scene = new THREE.Scene();
-    scene.fog = new THREE.FogExp2(0x06070a, 0.055);
+    scene.fog = new THREE.FogExp2(0x0b132b, 0.055);
 
     const camera = new THREE.PerspectiveCamera(45, width / height, 0.1, 100);
     camera.position.set(0, 0.2, isMobile ? 11.5 : 9.2);
@@ -40,35 +40,35 @@ export function HeroCanvas() {
     rootGroup.position.set(isMobile ? 0 : 2.1, isMobile ? 0.5 : -0.1, 0);
     scene.add(rootGroup);
 
-    // Core architectural wireframe lattice
+    // Core architectural wireframe lattice (Sky Blue)
     const icosaGeo = new THREE.IcosahedronGeometry(2.35, 1);
     const wireGeo = new THREE.WireframeGeometry(icosaGeo);
     const wireMat = new THREE.LineBasicMaterial({
-      color: 0x4f8cff,
+      color: 0x5bc0de,
       transparent: true,
-      opacity: 0.24,
+      opacity: 0.28,
     });
     const latticeMesh = new THREE.LineSegments(wireGeo, wireMat);
     rootGroup.add(latticeMesh);
 
-    // Inner nested octahedral core
+    // Inner nested octahedral core (Warm Cream)
     const innerGeo = new THREE.OctahedronGeometry(1.25, 0);
     const innerWire = new THREE.WireframeGeometry(innerGeo);
     const innerMat = new THREE.LineBasicMaterial({
-      color: 0x78e2d0,
+      color: 0xf4d6b0,
       transparent: true,
-      opacity: 0.34,
+      opacity: 0.36,
     });
     const innerCore = new THREE.LineSegments(innerWire, innerMat);
     rootGroup.add(innerCore);
 
-    // Precision orbital rings
+    // Precision orbital rings (Sky Blue & Slate Blue)
     const ringGeo1 = new THREE.RingGeometry(3.05, 3.07, 96);
     const ringMat1 = new THREE.MeshBasicMaterial({
-      color: 0x4f8cff,
+      color: 0x5bc0de,
       side: THREE.DoubleSide,
       transparent: true,
-      opacity: 0.2,
+      opacity: 0.22,
     });
     const ring1 = new THREE.Mesh(ringGeo1, ringMat1);
     ring1.rotation.set(Math.PI / 2.6, 0.35, 0);
@@ -76,16 +76,16 @@ export function HeroCanvas() {
 
     const ringGeo2 = new THREE.RingGeometry(3.6, 3.615, 96);
     const ringMat2 = new THREE.MeshBasicMaterial({
-      color: 0x9aa3b5,
+      color: 0x3a506b,
       side: THREE.DoubleSide,
       transparent: true,
-      opacity: 0.14,
+      opacity: 0.35,
     });
     const ring2 = new THREE.Mesh(ringGeo2, ringMat2);
     ring2.rotation.set(-Math.PI / 3.2, -0.45, 0.2);
     rootGroup.add(ring2);
 
-    // Vertex nodes extracted from icosahedron
+    // Vertex nodes extracted from icosahedron (Amber Orange)
     const posAttr = icosaGeo.attributes.position;
     const nodePositions: number[] = [];
     const seen = new Set<string>();
@@ -103,15 +103,15 @@ export function HeroCanvas() {
     const nodeGeo = new THREE.BufferGeometry();
     nodeGeo.setAttribute('position', new THREE.Float32BufferAttribute(nodePositions, 3));
     const nodeMat = new THREE.PointsMaterial({
-      color: 0x78e2d0,
+      color: 0xd97706,
       size: 0.11,
       transparent: true,
-      opacity: 0.9,
+      opacity: 0.92,
     });
     const vertexNodes = new THREE.Points(nodeGeo, nodeMat);
     rootGroup.add(vertexNodes);
 
-    // Subtle ambient spatial field particles
+    // Subtle ambient spatial field particles (Sky Blue)
     const fieldCount = isMobile ? 90 : 180;
     const fieldCoords = new Float32Array(fieldCount * 3);
     for (let i = 0; i < fieldCount; i++) {
@@ -125,10 +125,10 @@ export function HeroCanvas() {
     const fieldGeo = new THREE.BufferGeometry();
     fieldGeo.setAttribute('position', new THREE.BufferAttribute(fieldCoords, 3));
     const fieldMat = new THREE.PointsMaterial({
-      color: 0x78a9ff,
+      color: 0x5bc0de,
       size: 0.045,
       transparent: true,
-      opacity: 0.42,
+      opacity: 0.44,
     });
     const fieldPoints = new THREE.Points(fieldGeo, fieldMat);
     rootGroup.add(fieldPoints);

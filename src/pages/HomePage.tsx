@@ -175,14 +175,10 @@ export function HomePage() {
 
         <HeroCanvas />
 
-        {/* Subtle legibility gradient over left canvas */}
+        {/* Subtle legibility overlay over canvas */}
         <div
           aria-hidden="true"
-          className="pointer-events-none absolute inset-0 bg-gradient-to-r from-[#06070A] via-[#06070A]/80 to-transparent"
-        />
-        <div
-          aria-hidden="true"
-          className="pointer-events-none absolute inset-x-0 bottom-0 h-32 bg-gradient-to-t from-[#06070A] to-transparent"
+          className="pointer-events-none absolute inset-0 bg-[#0B132B]/55"
         />
 
         <div className="relative z-10 mx-auto w-full max-w-7xl px-5 sm:px-8">
@@ -191,10 +187,10 @@ export function HomePage() {
               initial={prefersReducedMotion ? false : { opacity: 0, y: 12 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.5, ease: [0.22, 1, 0.36, 1] }}
-              className="mb-6 inline-flex items-center gap-2.5 rounded-full border border-white/10 bg-white/[0.04] px-3.5 py-1.5 backdrop-blur-md"
+              className="mb-6 inline-flex items-center gap-2.5 rounded-full border border-[#3A506B] bg-[#1C2541]/90 px-3.5 py-1.5 backdrop-blur-md"
             >
-              <span className="h-1.5 w-1.5 rounded-full bg-[#78E2D0]" aria-hidden="true" />
-              <span className="font-mono text-[11px] font-medium uppercase tracking-[0.22em] text-[#CBD5E1]">
+              <span className="h-1.5 w-1.5 rounded-full bg-[#D97706]" aria-hidden="true" />
+              <span className="font-mono text-[11px] font-medium uppercase tracking-[0.22em] text-[#5BC0DE]">
                 NORAM DIGITAL SOLUTIONS
               </span>
             </motion.div>
@@ -203,10 +199,10 @@ export function HomePage() {
               initial={prefersReducedMotion ? false : { opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.65, delay: 0.08, ease: [0.22, 1, 0.36, 1] }}
-              className="font-display text-4xl font-bold leading-[1.05] tracking-[-0.035em] text-[#F4F6FA] sm:text-6xl lg:text-[4.25rem]"
+              className="font-display text-4xl font-bold leading-[1.05] tracking-[-0.035em] text-[#F4D6B0] sm:text-6xl lg:text-[4.25rem]"
             >
               Technology That Moves Your Business{' '}
-              <span className="bg-gradient-to-r from-[#F4F6FA] via-[#78A9FF] to-[#78E2D0] bg-clip-text text-transparent">
+              <span className="text-[#5BC0DE]">
                 Forward.
               </span>
             </motion.h1>
@@ -215,7 +211,7 @@ export function HomePage() {
               initial={prefersReducedMotion ? false : { opacity: 0, y: 18 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.65, delay: 0.16, ease: [0.22, 1, 0.36, 1] }}
-              className="mt-6 max-w-2xl text-base leading-relaxed text-[#9AA3B5] sm:text-lg lg:text-[1.15rem]"
+              className="mt-6 max-w-2xl text-base leading-relaxed text-[#F4D6B0]/85 sm:text-lg lg:text-[1.15rem]"
             >
               From intelligent software and modern websites to AI-powered automation and
               cybersecurity, we transform business challenges into purposeful digital solutions.
@@ -240,15 +236,15 @@ export function HomePage() {
               initial={prefersReducedMotion ? false : { opacity: 0 }}
               animate={{ opacity: 1 }}
               transition={{ duration: 0.8, delay: 0.38 }}
-              className="mt-14 flex flex-wrap items-center gap-x-8 gap-y-3 border-t border-white/[0.08] pt-7 text-xs text-[#646D82]"
+              className="mt-14 flex flex-wrap items-center gap-x-8 gap-y-3 border-t border-[#3A506B] pt-7 text-xs text-[#F4D6B0]/75"
             >
-              <span className="font-mono uppercase tracking-[0.2em] text-[#9AA3B5]">
+              <span className="font-mono uppercase tracking-[0.2em] text-[#5BC0DE]">
                 Core Capabilities
               </span>
               {['Software Engineering', 'Web Platforms', 'AI & Automation', 'Cybersecurity', 'Cloud & Strategy'].map(
                 (cap) => (
-                  <span key={cap} className="inline-flex items-center gap-2 text-[#9AA3B5]">
-                    <span className="h-1 w-1 rounded-full bg-[#4F8CFF]" aria-hidden="true" />
+                  <span key={cap} className="inline-flex items-center gap-2 text-[#F4D6B0]/85">
+                    <span className="h-1 w-1 rounded-full bg-[#D97706]" aria-hidden="true" />
                     {cap}
                   </span>
                 )
@@ -269,7 +265,7 @@ export function HomePage() {
                 title="We Turn Complex Challenges Into Meaningful Digital Solutions."
               />
 
-              <RevealBlock delay={0.1} className="mt-7 space-y-5 text-base leading-relaxed text-[#9AA3B5] sm:text-lg">
+              <RevealBlock delay={0.1} className="mt-7 space-y-5 text-base leading-relaxed text-[#F4D6B0]/80 sm:text-lg">
                 <p>
                   Every organization has different challenges, ambitions, and opportunities.
                 </p>
@@ -295,11 +291,11 @@ export function HomePage() {
             <div className="lg:col-span-5">
               <RevealBlock delay={0.12}>
                 <SpotlightCard className="p-6 sm:p-8">
-                  <div className="flex items-center justify-between border-b border-white/[0.07] pb-4">
-                    <span className="font-mono text-[10px] uppercase tracking-[0.22em] text-[#78A9FF]">
+                  <div className="flex items-center justify-between border-b border-[#3A506B] pb-4">
+                    <span className="font-mono text-[10px] uppercase tracking-[0.22em] text-[#5BC0DE]">
                       NORAM Synthesis Model
                     </span>
-                    <span className="font-mono text-[10px] text-[#78E2D0]">01 // ALIGNED</span>
+                    <span className="font-mono text-[10px] text-[#D97706]">01 // ALIGNED</span>
                   </div>
 
                   <div className="relative my-8 flex flex-col items-center">
@@ -310,7 +306,7 @@ export function HomePage() {
                         y1="38"
                         x2="58"
                         y2="202"
-                        stroke="url(#gradTechBiz)"
+                        stroke="#5BC0DE"
                         strokeWidth="1.5"
                       />
                       <line
@@ -318,7 +314,7 @@ export function HomePage() {
                         y1="38"
                         x2="262"
                         y2="202"
-                        stroke="url(#gradTechCre)"
+                        stroke="#D97706"
                         strokeWidth="1.5"
                       />
                       <line
@@ -326,7 +322,7 @@ export function HomePage() {
                         y1="202"
                         x2="262"
                         y2="202"
-                        stroke="rgba(255,255,255,0.18)"
+                        stroke="#3A506B"
                         strokeWidth="1.5"
                         strokeDasharray="4 4"
                       />
@@ -336,56 +332,45 @@ export function HomePage() {
                         cx="160"
                         cy="144"
                         r="34"
-                        fill="#0C101B"
-                        stroke="rgba(79,140,255,0.45)"
+                        fill="#0B132B"
+                        stroke="#5BC0DE"
                         strokeWidth="1.5"
                       />
-                      <circle cx="160" cy="144" r="14" fill="#4F8CFF" fillOpacity="0.2" />
-                      <circle cx="160" cy="144" r="4.5" fill="#78E2D0" />
+                      <circle cx="160" cy="144" r="14" fill="#1C2541" />
+                      <circle cx="160" cy="144" r="4.5" fill="#D97706" />
 
                       {/* Spokes to center */}
-                      <line x1="160" y1="62" x2="160" y2="110" stroke="rgba(120,226,208,0.4)" />
-                      <line x1="76" y1="190" x2="132" y2="160" stroke="rgba(79,140,255,0.4)" />
-                      <line x1="244" y1="190" x2="188" y2="160" stroke="rgba(79,140,255,0.4)" />
-
-                      <defs>
-                        <linearGradient id="gradTechBiz" x1="160" y1="38" x2="58" y2="202" gradientUnits="userSpaceOnUse">
-                          <stop stopColor="#78E2D0" />
-                          <stop offset="1" stopColor="#4F8CFF" />
-                        </linearGradient>
-                        <linearGradient id="gradTechCre" x1="160" y1="38" x2="262" y2="202" gradientUnits="userSpaceOnUse">
-                          <stop stopColor="#78E2D0" />
-                          <stop offset="1" stopColor="#CBD5E1" />
-                        </linearGradient>
-                      </defs>
+                      <line x1="160" y1="62" x2="160" y2="110" stroke="#5BC0DE" strokeOpacity="0.65" />
+                      <line x1="76" y1="190" x2="132" y2="160" stroke="#3A506B" />
+                      <line x1="244" y1="190" x2="188" y2="160" stroke="#D97706" strokeOpacity="0.65" />
 
                       {/* Node 1: Technology */}
                       <g>
-                        <rect x="102" y="14" width="116" height="36" rx="18" fill="#101524" stroke="#78E2D0" strokeOpacity="0.45" />
-                        <text x="160" y="36" textAnchor="middle" fill="#F4F6FA" fontSize="11" fontWeight="600" fontFamily="Plus Jakarta Sans, sans-serif">
+                        <rect x="102" y="14" width="116" height="36" rx="18" fill="#0B132B" stroke="#5BC0DE" />
+                        <text x="160" y="36" textAnchor="middle" fill="#F4D6B0" fontSize="11" fontWeight="600" fontFamily="Plus Jakarta Sans, sans-serif">
                           Technology
                         </text>
                       </g>
 
                       {/* Node 2: Creativity */}
                       <g>
-                        <rect x="8" y="190" width="112" height="36" rx="18" fill="#101524" stroke="#4F8CFF" strokeOpacity="0.45" />
-                        <text x="64" y="212" textAnchor="middle" fill="#F4F6FA" fontSize="11" fontWeight="600" fontFamily="Plus Jakarta Sans, sans-serif">
+                        <rect x="8" y="190" width="112" height="36" rx="18" fill="#0B132B" stroke="#D97706" />
+                        <text x="64" y="212" textAnchor="middle" fill="#F4D6B0" fontSize="11" fontWeight="600" fontFamily="Plus Jakarta Sans, sans-serif">
                           Creativity
                         </text>
                       </g>
 
                       {/* Node 3: Business */}
                       <g>
-                        <rect x="200" y="190" width="112" height="36" rx="18" fill="#101524" stroke="rgba(255,255,255,0.22)" />
-                        <text x="256" y="212" textAnchor="middle" fill="#F4F6FA" fontSize="11" fontWeight="600" fontFamily="Plus Jakarta Sans, sans-serif">
+                        <rect x="200" y="190" width="112" height="36" rx="18" fill="#0B132B" stroke="#3A506B" />
+                        <text x="256" y="212" textAnchor="middle" fill="#F4D6B0" fontSize="11" fontWeight="600" fontFamily="Plus Jakarta Sans, sans-serif">
                           Business
                         </text>
                       </g>
                     </svg>
                   </div>
 
-                  <p className="text-center text-xs leading-relaxed text-[#9AA3B5]">
+                  <p className="text-center text-xs leading-relaxed text-[#F4D6B0]/80">
                     Understanding the operational problem first ensures engineering and design serve
                     real organizational outcomes.
                   </p>
@@ -417,28 +402,28 @@ export function HomePage() {
               <RevealBlock key={service.slug} delay={index * 0.05}>
                 <SpotlightCard className="flex h-full flex-col p-6">
                   <div className="flex items-center justify-between">
-                    <span className="font-mono text-xs font-medium tracking-[0.2em] text-[#78A9FF]">
+                    <span className="font-mono text-xs font-medium tracking-[0.2em] text-[#5BC0DE]">
                       {service.number}
                     </span>
-                    <span className="h-1.5 w-1.5 rounded-full bg-white/20 transition-colors duration-300 group-hover:bg-[#78E2D0]" />
+                    <span className="h-1.5 w-1.5 rounded-full bg-[#3A506B] transition-colors duration-300 group-hover:bg-[#D97706]" />
                   </div>
 
                   <div className="mt-4">
                     <ServiceVisual type={service.visualType} compact />
                   </div>
 
-                  <h3 className="mt-5 font-display text-xl font-semibold leading-snug text-[#F4F6FA]">
+                  <h3 className="mt-5 font-display text-xl font-semibold leading-snug text-[#F4D6B0]">
                     {service.title}
                   </h3>
 
-                  <p className="mt-2.5 text-sm leading-relaxed text-[#9AA3B5]">
+                  <p className="mt-2.5 text-sm leading-relaxed text-[#F4D6B0]/80">
                     {service.summary}
                   </p>
 
-                  <ul className="mt-5 space-y-1.5 border-t border-white/[0.07] pt-4 text-xs text-[#9AA3B5]">
+                  <ul className="mt-5 space-y-1.5 border-t border-[#3A506B] pt-4 text-xs text-[#F4D6B0]/85">
                     {service.capabilities.slice(0, 4).map((cap) => (
                       <li key={cap} className="flex items-center gap-2">
-                        <span className="h-1 w-1 rounded-full bg-[#4F8CFF]" aria-hidden="true" />
+                        <span className="h-1 w-1 rounded-full bg-[#5BC0DE]" aria-hidden="true" />
                         <span>{cap}</span>
                       </li>
                     ))}
@@ -447,11 +432,11 @@ export function HomePage() {
                   <div className="mt-auto pt-6">
                     <Link
                       to={service.path}
-                      className="inline-flex items-center gap-2 text-sm font-medium text-[#F4F6FA] transition-colors hover:text-[#78A9FF]"
+                      className="inline-flex items-center gap-2 text-sm font-medium text-[#F4D6B0] transition-colors hover:text-[#5BC0DE]"
                     >
                       <span>Learn More</span>
                       <ArrowRight
-                        className="h-4 w-4 transition-transform duration-300 group-hover:translate-x-1"
+                        className="h-4 w-4 text-[#D97706] transition-transform duration-300 group-hover:translate-x-1"
                         aria-hidden="true"
                       />
                     </Link>
@@ -464,7 +449,7 @@ export function HomePage() {
       </section>
 
       {/* SECTION 4: INDUSTRIES WE SERVE */}
-      <section className="relative bg-[#080A0F] py-24 sm:py-32 border-y border-white/[0.06]">
+      <section className="relative bg-[#1C2541]/45 py-24 sm:py-32 border-y border-[#3A506B]">
         <div className="mx-auto max-w-7xl px-5 sm:px-8">
           <div className="flex flex-col justify-between gap-6 lg:flex-row lg:items-end">
             <SectionHeading
@@ -492,14 +477,14 @@ export function HomePage() {
                       onClick={() => setSelectedIndustryId(industry.id)}
                       className={`group flex items-center justify-between rounded-xl border px-4 py-3.5 text-left transition-all duration-200 cursor-pointer ${
                         active
-                          ? 'border-[#4F8CFF]/60 bg-[#4F8CFF]/10 text-white shadow-[0_0_24px_-10px_rgba(79,140,255,0.45)]'
-                          : 'border-white/[0.07] bg-[#0C0E15] text-[#9AA3B5] hover:border-white/18 hover:text-[#F4F6FA]'
+                          ? 'border-[#5BC0DE] bg-[#1C2541] text-[#F4D6B0] shadow-[0_0_24px_-10px_rgba(91,192,222,0.45)]'
+                          : 'border-[#3A506B] bg-[#0B132B] text-[#F4D6B0]/75 hover:border-[#5BC0DE] hover:text-[#F4D6B0]'
                       }`}
                     >
                       <span className="flex items-center gap-3">
                         <span
                           className={`font-mono text-[11px] ${
-                            active ? 'text-[#78E2D0]' : 'text-[#646D82]'
+                            active ? 'text-[#D97706]' : 'text-[#5BC0DE]'
                           }`}
                         >
                           {industry.index}
@@ -509,7 +494,7 @@ export function HomePage() {
                       <ArrowRight
                         className={`h-3.5 w-3.5 transition-transform duration-200 ${
                           active
-                            ? 'translate-x-0 text-[#78A9FF]'
+                            ? 'translate-x-0 text-[#5BC0DE]'
                             : '-translate-x-1 opacity-0 group-hover:translate-x-0 group-hover:opacity-100'
                         }`}
                         aria-hidden="true"
@@ -532,35 +517,35 @@ export function HomePage() {
                     transition={{ duration: 0.22 }}
                   >
                     <div className="flex items-center justify-between">
-                      <span className="font-mono text-[11px] uppercase tracking-[0.2em] text-[#78E2D0]">
+                      <span className="font-mono text-[11px] uppercase tracking-[0.2em] text-[#D97706]">
                         Industry // {selectedIndustry.index}
                       </span>
                       <Link
                         to={`/industries#${selectedIndustry.id}`}
-                        className="inline-flex items-center gap-1 text-xs text-[#78A9FF] hover:text-white"
+                        className="inline-flex items-center gap-1 text-xs text-[#5BC0DE] hover:text-[#F4D6B0]"
                       >
                         <span>Full Details</span>
                         <ArrowUpRight className="h-3.5 w-3.5" aria-hidden="true" />
                       </Link>
                     </div>
 
-                    <h3 className="mt-4 font-display text-2xl font-semibold text-[#F4F6FA]">
+                    <h3 className="mt-4 font-display text-2xl font-semibold text-[#F4D6B0]">
                       {selectedIndustry.name}
                     </h3>
 
-                    <p className="mt-3 text-sm leading-relaxed text-[#9AA3B5]">
+                    <p className="mt-3 text-sm leading-relaxed text-[#F4D6B0]/80">
                       {selectedIndustry.introduction}
                     </p>
 
-                    <div className="mt-6 border-t border-white/[0.08] pt-5">
-                      <p className="font-mono text-[10px] uppercase tracking-[0.2em] text-[#646D82]">
+                    <div className="mt-6 border-t border-[#3A506B] pt-5">
+                      <p className="font-mono text-[10px] uppercase tracking-[0.2em] text-[#5BC0DE]">
                         Challenges We Address
                       </p>
                       <ul className="mt-3 space-y-2.5">
                         {selectedIndustry.challenges.map((challenge) => (
-                          <li key={challenge} className="flex items-start gap-2.5 text-sm text-[#CBD5E1]">
+                          <li key={challenge} className="flex items-start gap-2.5 text-sm text-[#F4D6B0]/90">
                             <CheckCircle2
-                              className="mt-0.5 h-4 w-4 shrink-0 text-[#4F8CFF]"
+                              className="mt-0.5 h-4 w-4 shrink-0 text-[#5BC0DE]"
                               aria-hidden="true"
                             />
                             <span>{challenge}</span>
@@ -569,8 +554,8 @@ export function HomePage() {
                       </ul>
                     </div>
 
-                    <div className="mt-6 border-t border-white/[0.08] pt-5">
-                      <p className="font-mono text-[10px] uppercase tracking-[0.2em] text-[#646D82]">
+                    <div className="mt-6 border-t border-[#3A506B] pt-5">
+                      <p className="font-mono text-[10px] uppercase tracking-[0.2em] text-[#5BC0DE]">
                         Relevant Services
                       </p>
                       <div className="mt-3 flex flex-wrap gap-2">
@@ -581,7 +566,7 @@ export function HomePage() {
                             <Link
                               key={slug}
                               to={srv.path}
-                              className="rounded-full border border-white/12 bg-white/[0.04] px-3 py-1 text-xs text-[#F4F6FA] transition-colors hover:border-[#4F8CFF]/50 hover:bg-[#4F8CFF]/10"
+                              className="rounded-full border border-[#3A506B] bg-[#0B132B] px-3 py-1 text-xs text-[#F4D6B0] transition-colors hover:border-[#5BC0DE] hover:text-[#5BC0DE]"
                             >
                               {srv.shortTitle}
                             </Link>
@@ -614,16 +599,16 @@ export function HomePage() {
             {/* Left stage summary indicator */}
             <div className="lg:col-span-4">
               <div className="surface-card sticky top-28 rounded-2xl p-6 sm:p-7">
-                <span className="font-mono text-[10px] uppercase tracking-[0.22em] text-[#78A9FF]">
+                <span className="font-mono text-[10px] uppercase tracking-[0.22em] text-[#5BC0DE]">
                   Active Stage
                 </span>
-                <div className="mt-3 font-display text-4xl font-bold text-[#78E2D0]">
+                <div className="mt-3 font-display text-4xl font-bold text-[#D97706]">
                   {approachStages[activeApproachIndex].step}
                 </div>
-                <h3 className="mt-2 font-display text-xl font-semibold text-[#F4F6FA]">
+                <h3 className="mt-2 font-display text-xl font-semibold text-[#F4D6B0]">
                   {approachStages[activeApproachIndex].title}
                 </h3>
-                <p className="mt-2.5 text-sm leading-relaxed text-[#9AA3B5]">
+                <p className="mt-2.5 text-sm leading-relaxed text-[#F4D6B0]/80">
                   {approachStages[activeApproachIndex].detail}
                 </p>
 
@@ -635,7 +620,7 @@ export function HomePage() {
                       aria-label={`Highlight stage ${st.step}: ${st.title}`}
                       onClick={() => setActiveApproachIndex(idx)}
                       className={`h-1.5 flex-1 rounded-full transition-all cursor-pointer ${
-                        idx <= activeApproachIndex ? 'bg-[#4F8CFF]' : 'bg-white/12'
+                        idx <= activeApproachIndex ? 'bg-[#5BC0DE]' : 'bg-[#3A506B]'
                       }`}
                     />
                   ))}
@@ -647,11 +632,11 @@ export function HomePage() {
             <div className="relative lg:col-span-8 lg:pl-8">
               <div
                 aria-hidden="true"
-                className="absolute bottom-4 left-4 top-4 hidden w-px bg-white/10 sm:block"
+                className="absolute bottom-4 left-4 top-4 hidden w-px bg-[#3A506B] sm:block"
               >
                 <div
                   ref={approachProgressRef}
-                  className="h-full w-full origin-top bg-gradient-to-b from-[#4F8CFF] via-[#78E2D0] to-[#4F8CFF]"
+                  className="h-full w-full origin-top bg-[#5BC0DE]"
                 />
               </div>
 
@@ -664,30 +649,30 @@ export function HomePage() {
                         onMouseEnter={() => setActiveApproachIndex(idx)}
                         className={`approach-stage-card relative rounded-2xl border p-6 transition-all duration-300 sm:ml-10 sm:p-8 ${
                           isCurrent
-                            ? 'border-[#4F8CFF]/45 bg-[#101421] shadow-[0_20px_45px_-25px_rgba(79,140,255,0.45)]'
-                            : 'border-white/[0.08] bg-[#0B0D14]'
+                            ? 'border-[#5BC0DE] bg-[#1C2541] shadow-[0_20px_45px_-25px_rgba(91,192,222,0.35)]'
+                            : 'border-[#3A506B] bg-[#1C2541]/60'
                         }`}
                       >
                         <span
                           aria-hidden="true"
                           className={`absolute -left-[31px] top-9 hidden h-3 w-3 rounded-full border-2 transition-colors sm:block ${
                             isCurrent
-                              ? 'border-[#78E2D0] bg-[#06070A]'
-                              : 'border-white/25 bg-[#06070A]'
+                              ? 'border-[#D97706] bg-[#0B132B]'
+                              : 'border-[#3A506B] bg-[#0B132B]'
                           }`}
                         />
 
                         <div className="flex items-center gap-3">
-                          <span className="font-mono text-xs font-medium tracking-[0.18em] text-[#78E2D0]">
+                          <span className="font-mono text-xs font-medium tracking-[0.18em] text-[#D97706]">
                             {stage.step}
                           </span>
-                          <span className="h-px w-8 bg-white/15" aria-hidden="true" />
-                          <h3 className="font-display text-xl font-semibold text-[#F4F6FA] sm:text-2xl">
+                          <span className="h-px w-8 bg-[#3A506B]" aria-hidden="true" />
+                          <h3 className="font-display text-xl font-semibold text-[#F4D6B0] sm:text-2xl">
                             {stage.title}
                           </h3>
                         </div>
 
-                        <p className="mt-3 text-base leading-relaxed text-[#9AA3B5]">
+                        <p className="mt-3 text-base leading-relaxed text-[#F4D6B0]/80">
                           {stage.summary}
                         </p>
                       </div>
@@ -701,7 +686,7 @@ export function HomePage() {
       </section>
 
       {/* SECTION 6: FEATURED PROJECTS */}
-      <section className="relative border-t border-white/[0.06] bg-[#080A0F] py-24 sm:py-32">
+      <section className="relative border-t border-[#3A506B] bg-[#1C2541]/45 py-24 sm:py-32">
         <div className="mx-auto max-w-7xl px-5 sm:px-8">
           <div className="flex flex-col justify-between gap-6 lg:flex-row lg:items-end">
             <SectionHeading
@@ -721,8 +706,8 @@ export function HomePage() {
                     onClick={() => setProjectFilter(cat)}
                     className={`rounded-full border px-4 py-1.5 text-xs font-medium transition-colors cursor-pointer ${
                       active
-                        ? 'border-[#4F8CFF]/60 bg-[#4F8CFF]/15 text-white'
-                        : 'border-white/10 bg-white/[0.02] text-[#9AA3B5] hover:text-white'
+                        ? 'border-[#5BC0DE] bg-[#5BC0DE]/15 text-[#F4D6B0]'
+                        : 'border-[#3A506B] bg-[#0B132B] text-[#F4D6B0]/75 hover:border-[#5BC0DE] hover:text-[#F4D6B0]'
                     }`}
                   >
                     {cat}
@@ -738,7 +723,7 @@ export function HomePage() {
                 <SpotlightCard className="overflow-hidden">
                   <div className="grid grid-cols-1 lg:grid-cols-12">
                     <div
-                      className={`min-h-[300px] border-b border-white/[0.08] lg:col-span-7 lg:min-h-[380px] lg:border-b-0 ${
+                      className={`min-h-[300px] border-b border-[#3A506B] lg:col-span-7 lg:min-h-[380px] lg:border-b-0 ${
                         idx % 2 === 1 ? 'lg:order-2 lg:border-l' : 'lg:border-r'
                       }`}
                     >
@@ -747,15 +732,15 @@ export function HomePage() {
 
                     <div className="flex flex-col justify-between p-6 sm:p-8 lg:col-span-5 lg:p-10">
                       <div>
-                        <span className="inline-flex items-center rounded-full border border-[#4F8CFF]/30 bg-[#4F8CFF]/10 px-3 py-1 font-mono text-[10px] uppercase tracking-[0.18em] text-[#78A9FF]">
+                        <span className="inline-flex items-center rounded-full border border-[#5BC0DE] bg-[#0B132B] px-3 py-1 font-mono text-[10px] uppercase tracking-[0.18em] text-[#5BC0DE]">
                           {project.categoryLabel}
                         </span>
 
-                        <h3 className="mt-5 font-display text-2xl font-semibold text-[#F4F6FA] sm:text-3xl">
+                        <h3 className="mt-5 font-display text-2xl font-semibold text-[#F4D6B0] sm:text-3xl">
                           {project.title}
                         </h3>
 
-                        <p className="mt-3.5 text-sm leading-relaxed text-[#9AA3B5] sm:text-base">
+                        <p className="mt-3.5 text-sm leading-relaxed text-[#F4D6B0]/80 sm:text-base">
                           {project.summary}
                         </p>
 
@@ -763,7 +748,7 @@ export function HomePage() {
                           {project.technologies.map((tech) => (
                             <span
                               key={tech}
-                              className="rounded-md border border-white/10 bg-white/[0.03] px-2.5 py-1 font-mono text-[11px] text-[#CBD5E1]"
+                              className="rounded-md border border-[#3A506B] bg-[#0B132B] px-2.5 py-1 font-mono text-[11px] text-[#F4D6B0]/90"
                             >
                               {tech}
                             </span>
@@ -771,20 +756,20 @@ export function HomePage() {
                         </div>
                       </div>
 
-                      <div className="mt-8 flex flex-wrap items-center justify-between gap-4 border-t border-white/[0.08] pt-6">
+                      <div className="mt-8 flex flex-wrap items-center justify-between gap-4 border-t border-[#3A506B] pt-6">
                         <Link
                           to={`/portfolio#${project.slug}`}
-                          className="inline-flex items-center gap-2 text-sm font-medium text-[#F4F6FA] transition-colors hover:text-[#78A9FF]"
+                          className="inline-flex items-center gap-2 text-sm font-medium text-[#F4D6B0] transition-colors hover:text-[#5BC0DE]"
                         >
                           <span>Explore Project Overview</span>
-                          <ArrowRight className="h-4 w-4" aria-hidden="true" />
+                          <ArrowRight className="h-4 w-4 text-[#D97706]" aria-hidden="true" />
                         </Link>
                         {project.liveUrl && (
                           <a
                             href={project.liveUrl}
                             target="_blank"
                             rel="noopener noreferrer"
-                            className="inline-flex items-center gap-1.5 text-xs font-medium text-[#78E2D0] hover:underline"
+                            className="inline-flex items-center gap-1.5 text-xs font-medium text-[#5BC0DE] hover:underline"
                           >
                             <span>View Project</span>
                             <ArrowUpRight className="h-3.5 w-3.5" aria-hidden="true" />
@@ -817,7 +802,7 @@ export function HomePage() {
                   title="More Than Technology. A Thoughtful Approach to Solving Problems."
                 />
                 <RevealBlock delay={0.12}>
-                  <p className="mt-5 text-base leading-relaxed text-[#9AA3B5]">
+                  <p className="mt-5 text-base leading-relaxed text-[#F4D6B0]/80">
                     We treat engineering and design as disciplined problem-solving—prioritizing
                     long-term maintainability, clear communication, and systems tailored to your
                     organization.
@@ -832,20 +817,20 @@ export function HomePage() {
             </div>
 
             <div className="lg:col-span-7">
-              <div className="divide-y divide-white/[0.08] border-y border-white/[0.08]">
+              <div className="divide-y divide-[#3A506B] border-y border-[#3A506B]">
                 {whyNoramPrinciples.map((item, idx) => {
                   const Icon = item.icon;
                   return (
                     <RevealBlock key={item.title} delay={idx * 0.04}>
                       <div className="group flex items-start gap-5 py-7 transition-colors">
-                        <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl border border-white/10 bg-[#0D111B] text-[#78A9FF] transition-colors duration-300 group-hover:border-[#4F8CFF]/50 group-hover:text-[#78E2D0]">
+                        <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl border border-[#3A506B] bg-[#1C2541] text-[#5BC0DE] transition-colors duration-300 group-hover:border-[#5BC0DE] group-hover:text-[#D97706]">
                           <Icon className="h-5 w-5" aria-hidden="true" />
                         </div>
                         <div>
-                          <h3 className="font-display text-lg font-semibold text-[#F4F6FA] sm:text-xl">
+                          <h3 className="font-display text-lg font-semibold text-[#F4D6B0] sm:text-xl">
                             {item.title}
                           </h3>
-                          <p className="mt-2 text-sm leading-relaxed text-[#9AA3B5] sm:text-base">
+                          <p className="mt-2 text-sm leading-relaxed text-[#F4D6B0]/80 sm:text-base">
                             {item.description}
                           </p>
                         </div>
@@ -860,7 +845,7 @@ export function HomePage() {
       </section>
 
       {/* SECTION 8: TECHNOLOGY AND EXPERTISE */}
-      <section className="relative border-t border-white/[0.06] bg-[#080A0F] py-24 sm:py-32">
+      <section className="relative border-t border-[#3A506B] bg-[#1C2541]/45 py-24 sm:py-32">
         <div className="mx-auto max-w-7xl px-5 sm:px-8">
           <div className="flex flex-col justify-between gap-6 lg:flex-row lg:items-end">
             <SectionHeading
@@ -875,8 +860,8 @@ export function HomePage() {
                 onClick={() => setTechFilter('all')}
                 className={`rounded-full border px-3.5 py-1.5 text-xs font-medium transition-colors cursor-pointer ${
                   techFilter === 'all'
-                    ? 'border-[#4F8CFF]/60 bg-[#4F8CFF]/15 text-white'
-                    : 'border-white/10 bg-white/[0.02] text-[#9AA3B5] hover:text-white'
+                    ? 'border-[#5BC0DE] bg-[#5BC0DE]/15 text-[#F4D6B0]'
+                    : 'border-[#3A506B] bg-[#0B132B] text-[#F4D6B0]/75 hover:border-[#5BC0DE] hover:text-[#F4D6B0]'
                 }`}
               >
                 All Categories
@@ -888,8 +873,8 @@ export function HomePage() {
                   onClick={() => setTechFilter(cat.id)}
                   className={`rounded-full border px-3.5 py-1.5 text-xs font-medium transition-colors cursor-pointer ${
                     techFilter === cat.id
-                      ? 'border-[#4F8CFF]/60 bg-[#4F8CFF]/15 text-white'
-                      : 'border-white/10 bg-white/[0.02] text-[#9AA3B5] hover:text-white'
+                      ? 'border-[#5BC0DE] bg-[#5BC0DE]/15 text-[#F4D6B0]'
+                      : 'border-[#3A506B] bg-[#0B132B] text-[#F4D6B0]/75 hover:border-[#5BC0DE] hover:text-[#F4D6B0]'
                   }`}
                 >
                   {cat.title}
@@ -902,14 +887,14 @@ export function HomePage() {
             {visibleTechCategories.map((category) => (
               <RevealBlock key={category.id}>
                 <div className="surface-card rounded-2xl p-6 sm:p-8">
-                  <div className="flex flex-col justify-between gap-2 border-b border-white/[0.07] pb-5 sm:flex-row sm:items-end">
+                  <div className="flex flex-col justify-between gap-2 border-b border-[#3A506B] pb-5 sm:flex-row sm:items-end">
                     <div>
-                      <h3 className="font-display text-lg font-semibold text-[#F4F6FA] sm:text-xl">
+                      <h3 className="font-display text-lg font-semibold text-[#F4D6B0] sm:text-xl">
                         {category.title}
                       </h3>
-                      <p className="mt-1 text-sm text-[#9AA3B5]">{category.description}</p>
+                      <p className="mt-1 text-sm text-[#F4D6B0]/80">{category.description}</p>
                     </div>
-                    <span className="font-mono text-[11px] uppercase tracking-[0.2em] text-[#646D82]">
+                    <span className="font-mono text-[11px] uppercase tracking-[0.2em] text-[#5BC0DE]">
                       {category.items.length} Technologies
                     </span>
                   </div>
@@ -918,14 +903,14 @@ export function HomePage() {
                     {category.items.map((tech) => (
                       <div
                         key={tech.name}
-                        className="group flex items-center gap-3.5 rounded-xl border border-white/[0.07] bg-[#0B0E16] p-3.5 transition-colors hover:border-[#4F8CFF]/40"
+                        className="group flex items-center gap-3.5 rounded-xl border border-[#3A506B] bg-[#0B132B] p-3.5 transition-colors hover:border-[#5BC0DE]"
                       >
-                        <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg border border-white/10 bg-[#121726] font-mono text-[11px] font-semibold tracking-tight text-[#78A9FF] transition-colors group-hover:text-[#78E2D0]">
+                        <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg border border-[#3A506B] bg-[#1C2541] font-mono text-[11px] font-semibold tracking-tight text-[#5BC0DE] transition-colors group-hover:text-[#D97706]">
                           {tech.mark}
                         </span>
                         <div className="min-w-0">
-                          <div className="text-sm font-medium text-[#F4F6FA]">{tech.name}</div>
-                          <div className="truncate text-xs text-[#646D82]">{tech.role}</div>
+                          <div className="text-sm font-medium text-[#F4D6B0]">{tech.name}</div>
+                          <div className="truncate text-xs text-[#F4D6B0]/70">{tech.role}</div>
                         </div>
                       </div>
                     ))}
@@ -948,10 +933,10 @@ export function HomePage() {
             <div className="mt-12 grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-3">
               {verifiedTestimonials.map((item) => (
                 <SpotlightCard key={item.id} className="p-7">
-                  <p className="text-sm leading-relaxed text-[#CBD5E1]">&ldquo;{item.quote}&rdquo;</p>
-                  <div className="mt-6 border-t border-white/[0.08] pt-4">
-                    <div className="text-sm font-semibold text-[#F4F6FA]">{item.authorName}</div>
-                    <div className="text-xs text-[#9AA3B5]">
+                  <p className="text-sm leading-relaxed text-[#F4D6B0]/90">&ldquo;{item.quote}&rdquo;</p>
+                  <div className="mt-6 border-t border-[#3A506B] pt-4">
+                    <div className="text-sm font-semibold text-[#F4D6B0]">{item.authorName}</div>
+                    <div className="text-xs text-[#5BC0DE]">
                       {item.authorRole}, {item.organization}
                     </div>
                   </div>

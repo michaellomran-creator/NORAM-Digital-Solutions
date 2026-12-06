@@ -39,15 +39,15 @@ export function Footer() {
   );
 
   return (
-    <footer className="relative overflow-hidden border-t border-white/[0.08] bg-[#050609]">
-      {/* Subtle architectural horizon illumination */}
+    <footer className="relative overflow-hidden border-t border-[#3A506B] bg-[#0B132B]">
+      {/* Subtle architectural horizon line */}
       <div
         aria-hidden="true"
-        className="pointer-events-none absolute inset-x-0 top-0 h-px bg-gradient-to-r from-transparent via-[#4F8CFF]/40 to-transparent"
+        className="pointer-events-none absolute inset-x-0 top-0 h-px bg-[#5BC0DE]/40"
       />
       <div
         aria-hidden="true"
-        className="pointer-events-none absolute left-1/2 top-0 h-64 w-[760px] -translate-x-1/2 -translate-y-1/2 rounded-full bg-[#4F8CFF]/[0.06] blur-3xl"
+        className="pointer-events-none absolute left-1/2 top-0 h-64 w-[760px] -translate-x-1/2 -translate-y-1/2 rounded-full bg-[#1C2541]/60 blur-3xl"
       />
 
       <div className="relative mx-auto max-w-7xl px-5 pb-12 pt-16 sm:px-8 lg:pt-20">
@@ -55,60 +55,60 @@ export function Footer() {
           {/* Brand Column */}
           <div className="lg:col-span-4">
             <Link to="/" className="inline-flex items-center gap-3">
-              <span className="flex h-10 w-10 items-center justify-center rounded-xl border border-white/12 bg-[#0C0E14]">
+              <span className="flex h-10 w-10 items-center justify-center rounded-xl border border-[#3A506B] bg-[#1C2541]">
                 <svg width="22" height="22" viewBox="0 0 64 64" fill="none" aria-hidden="true">
                   <path
                     d="M18 46V18L34 38V18"
-                    stroke="#F4F6FA"
+                    stroke="#F4D6B0"
                     strokeWidth="4.5"
                     strokeLinecap="round"
                     strokeLinejoin="round"
                   />
                   <path
                     d="M34 18L46 32L34 46"
-                    stroke="#4F8CFF"
+                    stroke="#5BC0DE"
                     strokeWidth="4.5"
                     strokeLinecap="round"
                     strokeLinejoin="round"
                   />
-                  <circle cx="46" cy="18" r="3.5" fill="#78E2D0" />
+                  <circle cx="46" cy="18" r="3.5" fill="#D97706" />
                 </svg>
               </span>
               <div>
-                <p className="font-display text-base font-bold tracking-[0.14em] text-[#F4F6FA]">
+                <p className="font-display text-base font-bold tracking-[0.14em] text-[#F4D6B0]">
                   {companyConfig.name}
                 </p>
               </div>
             </Link>
 
-            <p className="mt-5 max-w-sm text-sm leading-relaxed text-[#9AA3B5]">
+            <p className="mt-5 max-w-sm text-sm leading-relaxed text-[#F4D6B0]/80">
               {companyConfig.tagline}
             </p>
 
             {/* Verified Contact Details Only */}
             {hasContactChannels ? (
-              <div className="mt-6 space-y-2.5 text-sm text-[#9AA3B5]">
+              <div className="mt-6 space-y-2.5 text-sm text-[#F4D6B0]/80">
                 {contact.email && (
                   <a
                     href={`mailto:${contact.email}`}
-                    className="flex items-center gap-2.5 transition-colors hover:text-white"
+                    className="flex items-center gap-2.5 transition-colors hover:text-[#5BC0DE]"
                   >
-                    <Mail className="h-4 w-4 text-[#4F8CFF]" aria-hidden="true" />
+                    <Mail className="h-4 w-4 text-[#5BC0DE]" aria-hidden="true" />
                     <span>{contact.email}</span>
                   </a>
                 )}
                 {contact.phone && (
                   <a
                     href={`tel:${contact.phone.replace(/\s+/g, '')}`}
-                    className="flex items-center gap-2.5 transition-colors hover:text-white"
+                    className="flex items-center gap-2.5 transition-colors hover:text-[#5BC0DE]"
                   >
-                    <Phone className="h-4 w-4 text-[#4F8CFF]" aria-hidden="true" />
+                    <Phone className="h-4 w-4 text-[#5BC0DE]" aria-hidden="true" />
                     <span>{contact.phone}</span>
                   </a>
                 )}
                 {contact.address && (
                   <div className="flex items-start gap-2.5">
-                    <MapPin className="mt-0.5 h-4 w-4 shrink-0 text-[#4F8CFF]" aria-hidden="true" />
+                    <MapPin className="mt-0.5 h-4 w-4 shrink-0 text-[#5BC0DE]" aria-hidden="true" />
                     <span>{contact.address}</span>
                   </div>
                 )}
@@ -117,7 +117,7 @@ export function Footer() {
               <div className="mt-6">
                 <Link
                   to="/contact"
-                  className="inline-flex items-center gap-1.5 font-mono text-xs uppercase tracking-[0.16em] text-[#78A9FF] transition-colors hover:text-white"
+                  className="inline-flex items-center gap-1.5 font-mono text-xs uppercase tracking-[0.16em] text-[#5BC0DE] transition-colors hover:text-[#D97706]"
                 >
                   <span>Start a project conversation</span>
                   <ArrowUpRight className="h-3.5 w-3.5" aria-hidden="true" />
@@ -134,7 +134,7 @@ export function Footer() {
                     href={social.href}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="inline-flex items-center gap-1.5 rounded-full border border-white/10 bg-white/[0.03] px-3.5 py-1.5 text-xs font-medium text-[#CBD5E1] transition-colors hover:border-[#4F8CFF]/45 hover:text-white"
+                    className="inline-flex items-center gap-1.5 rounded-full border border-[#3A506B] bg-[#1C2541] px-3.5 py-1.5 text-xs font-medium text-[#F4D6B0] transition-colors hover:border-[#5BC0DE] hover:text-[#5BC0DE]"
                   >
                     <span>{social.label}</span>
                     <ArrowUpRight className="h-3 w-3" aria-hidden="true" />
@@ -147,7 +147,7 @@ export function Footer() {
           {/* Navigation Columns */}
           <div className="grid grid-cols-2 gap-8 sm:grid-cols-4 lg:col-span-8">
             <div>
-              <h3 className="font-mono text-[11px] font-medium uppercase tracking-[0.2em] text-[#646D82]">
+              <h3 className="font-mono text-[11px] font-medium uppercase tracking-[0.2em] text-[#5BC0DE]">
                 Company
               </h3>
               <ul className="mt-4 space-y-2.5">
@@ -155,7 +155,7 @@ export function Footer() {
                   <li key={item.to}>
                     <Link
                       to={item.to}
-                      className="text-sm text-[#9AA3B5] transition-colors hover:text-white"
+                      className="text-sm text-[#F4D6B0]/80 transition-colors hover:text-[#5BC0DE]"
                     >
                       {item.label}
                     </Link>
@@ -165,7 +165,7 @@ export function Footer() {
             </div>
 
             <div>
-              <h3 className="font-mono text-[11px] font-medium uppercase tracking-[0.2em] text-[#646D82]">
+              <h3 className="font-mono text-[11px] font-medium uppercase tracking-[0.2em] text-[#5BC0DE]">
                 Services
               </h3>
               <ul className="mt-4 space-y-2.5">
@@ -173,7 +173,7 @@ export function Footer() {
                   <li key={item.to}>
                     <Link
                       to={item.to}
-                      className="text-sm text-[#9AA3B5] transition-colors hover:text-white"
+                      className="text-sm text-[#F4D6B0]/80 transition-colors hover:text-[#5BC0DE]"
                     >
                       {item.label}
                     </Link>
@@ -183,7 +183,7 @@ export function Footer() {
             </div>
 
             <div>
-              <h3 className="font-mono text-[11px] font-medium uppercase tracking-[0.2em] text-[#646D82]">
+              <h3 className="font-mono text-[11px] font-medium uppercase tracking-[0.2em] text-[#5BC0DE]">
                 Industries
               </h3>
               <ul className="mt-4 space-y-2.5">
@@ -191,7 +191,7 @@ export function Footer() {
                   <li key={item.to}>
                     <Link
                       to={item.to}
-                      className="text-sm text-[#9AA3B5] transition-colors hover:text-white"
+                      className="text-sm text-[#F4D6B0]/80 transition-colors hover:text-[#5BC0DE]"
                     >
                       {item.label}
                     </Link>
@@ -201,7 +201,7 @@ export function Footer() {
             </div>
 
             <div>
-              <h3 className="font-mono text-[11px] font-medium uppercase tracking-[0.2em] text-[#646D82]">
+              <h3 className="font-mono text-[11px] font-medium uppercase tracking-[0.2em] text-[#5BC0DE]">
                 Legal
               </h3>
               <ul className="mt-4 space-y-2.5">
@@ -209,7 +209,7 @@ export function Footer() {
                   <li key={item.to}>
                     <Link
                       to={item.to}
-                      className="text-sm text-[#9AA3B5] transition-colors hover:text-white"
+                      className="text-sm text-[#F4D6B0]/80 transition-colors hover:text-[#5BC0DE]"
                     >
                       {item.label}
                     </Link>
@@ -221,11 +221,11 @@ export function Footer() {
         </div>
 
         {/* Bottom Copyright Bar */}
-        <div className="mt-14 flex flex-col items-start justify-between gap-4 border-t border-white/[0.07] pt-8 text-xs text-[#646D82] sm:flex-row sm:items-center">
+        <div className="mt-14 flex flex-col items-start justify-between gap-4 border-t border-[#3A506B] pt-8 text-xs text-[#F4D6B0]/65 sm:flex-row sm:items-center">
           <p>
             &copy; {year} {companyConfig.name}. All rights reserved.
           </p>
-          <p className="font-mono text-[11px] tracking-wider text-[#646D82]">
+          <p className="font-mono text-[11px] tracking-wider text-[#5BC0DE]">
             ENGINEERED FOR PRECISION &amp; CLARITY
           </p>
         </div>

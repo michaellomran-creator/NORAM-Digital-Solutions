@@ -46,7 +46,7 @@ export function InitialLoader() {
             transition: { duration: 0.55, ease: [0.76, 0, 0.24, 1] },
           }}
           aria-hidden="true"
-          className="fixed inset-0 z-[100] flex flex-col items-center justify-center bg-[#06070A] px-6"
+          className="fixed inset-0 z-[100] flex flex-col items-center justify-center bg-[#0B132B] px-6"
         >
           <div className="relative flex flex-col items-center gap-6">
             <motion.div
@@ -56,10 +56,10 @@ export function InitialLoader() {
               className="flex items-center gap-3.5"
             >
               <svg width="36" height="36" viewBox="0 0 64 64" fill="none">
-                <rect width="64" height="64" rx="14" fill="#0C0E14" stroke="rgba(255,255,255,0.12)" strokeWidth="2" />
+                <rect width="64" height="64" rx="14" fill="#1C2541" stroke="#3A506B" strokeWidth="2" />
                 <motion.path
                   d="M18 46V18L34 38V18"
-                  stroke="#F4F6FA"
+                  stroke="#F4D6B0"
                   strokeWidth="3.5"
                   strokeLinecap="round"
                   strokeLinejoin="round"
@@ -69,7 +69,7 @@ export function InitialLoader() {
                 />
                 <motion.path
                   d="M34 18L46 32L34 46"
-                  stroke="#4F8CFF"
+                  stroke="#5BC0DE"
                   strokeWidth="3.5"
                   strokeLinecap="round"
                   strokeLinejoin="round"
@@ -81,28 +81,28 @@ export function InitialLoader() {
                   cx="46"
                   cy="18"
                   r="3"
-                  fill="#78E2D0"
+                  fill="#D97706"
                   initial={{ scale: 0 }}
                   animate={{ scale: 1 }}
                   transition={{ duration: 0.25, delay: 0.4 }}
                 />
               </svg>
               <div className="flex flex-col">
-                <span className="font-display text-lg font-bold tracking-[0.22em] text-[#F4F6FA]">
+                <span className="font-display text-lg font-bold tracking-[0.22em] text-[#F4D6B0]">
                   NORAM
                 </span>
-                <span className="font-mono text-[10px] tracking-[0.28em] text-[#646D82]">
+                <span className="font-mono text-[10px] tracking-[0.28em] text-[#5BC0DE]">
                   DIGITAL SOLUTIONS
                 </span>
               </div>
             </motion.div>
 
-            <div className="h-[1px] w-48 overflow-hidden bg-white/10">
+            <div className="h-[1px] w-48 overflow-hidden bg-[#3A506B]">
               <motion.div
                 initial={{ scaleX: 0 }}
                 animate={{ scaleX: 1 }}
                 transition={{ duration: 0.85, ease: [0.22, 1, 0.36, 1] }}
-                className="h-full w-full origin-left bg-gradient-to-r from-[#4F8CFF] to-[#78E2D0]"
+                className="h-full w-full origin-left bg-[#5BC0DE]"
               />
             </div>
           </div>

@@ -12,13 +12,13 @@ export function NotFoundPage() {
 
       <section className="relative flex min-h-[75vh] items-center justify-center px-5 pt-28 pb-20 sm:px-8">
         <div className="max-w-xl text-center">
-          <span className="font-mono text-xs uppercase tracking-[0.25em] text-[#78A9FF]">
+          <span className="font-mono text-xs uppercase tracking-[0.25em] text-[#5BC0DE]">
             Error // 404
           </span>
-          <h1 className="mt-4 font-display text-4xl font-bold tracking-[-0.03em] text-[#F4F6FA] sm:text-5xl">
+          <h1 className="mt-4 font-display text-4xl font-bold tracking-[-0.03em] text-[#F4D6B0] sm:text-5xl">
             Page Not Found
           </h1>
-          <p className="mt-4 text-base text-[#9AA3B5]">
+          <p className="mt-4 text-base text-[#F4D6B0]/80">
             The page you are looking for may have moved or does not exist.
           </p>
           <div className="mt-8 flex flex-wrap items-center justify-center gap-4">

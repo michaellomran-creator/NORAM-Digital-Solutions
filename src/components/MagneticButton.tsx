@@ -73,11 +73,11 @@ export function MagneticButton(props: MagneticButtonProps) {
 
   const variantClasses: Record<Variant, string> = {
     primary:
-      'bg-[#F4F6FA] text-[#06070A] font-semibold border border-white/20 shadow-[0_1px_2px_rgba(0,0,0,0.4),0_0_24px_-6px_rgba(79,140,255,0.4)] hover:bg-white hover:shadow-[0_12px_28px_-10px_rgba(79,140,255,0.55)]',
+      'bg-[#D97706] text-[#0B132B] font-semibold border border-[#D97706] shadow-[0_1px_2px_rgba(11,19,43,0.45)] hover:bg-[#F4D6B0] hover:border-[#F4D6B0] hover:shadow-[0_12px_28px_-10px_rgba(217,119,6,0.45)]',
     secondary:
-      'bg-[#10131C]/90 text-[#F4F6FA] font-medium border border-white/14 hover:border-[#4F8CFF]/50 hover:bg-[#151A27] shadow-[inset_0_1px_0_rgba(255,255,255,0.06)]',
+      'bg-[#1C2541] text-[#F4D6B0] font-medium border border-[#3A506B] hover:border-[#5BC0DE] hover:text-[#5BC0DE]',
     ghost:
-      'bg-transparent text-[#CBD5E1] font-medium border border-transparent hover:text-white px-2 py-1.5',
+      'bg-transparent text-[#F4D6B0] font-medium border border-transparent hover:text-[#5BC0DE] px-2 py-1.5',
   };
 
   const baseClasses = [
@@ -98,13 +98,13 @@ export function MagneticButton(props: MagneticButtonProps) {
       {variant === 'primary' && (
         <span
           aria-hidden="true"
-          className="pointer-events-none absolute inset-0 -translate-x-full bg-gradient-to-r from-transparent via-[#4F8CFF]/20 to-transparent transition-transform duration-700 ease-out group-hover:translate-x-full"
+          className="pointer-events-none absolute inset-0 -translate-x-full bg-[#F4D6B0]/25 transition-transform duration-700 ease-out group-hover:translate-x-full"
         />
       )}
       {variant === 'secondary' && (
         <span
           aria-hidden="true"
-          className="pointer-events-none absolute inset-0 opacity-0 transition-opacity duration-300 group-hover:opacity-100 bg-gradient-to-r from-[#4F8CFF]/10 via-transparent to-[#78E2D0]/10"
+          className="pointer-events-none absolute inset-0 opacity-0 transition-opacity duration-300 group-hover:opacity-100 bg-[#5BC0DE]/10"
         />
       )}
       <span className="relative z-10 inline-flex items-center gap-2.5">

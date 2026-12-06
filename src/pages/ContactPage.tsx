@@ -204,14 +204,14 @@ export function ContactPage() {
 
         <div className="relative z-10 mx-auto max-w-7xl px-5 sm:px-8">
           <RevealBlock>
-            <div className="mb-5 inline-flex items-center gap-2.5 font-mono text-[11px] uppercase tracking-[0.22em] text-[#78A9FF]">
-              <span className="h-1.5 w-1.5 rounded-full bg-[#78E2D0]" aria-hidden="true" />
+            <div className="mb-5 inline-flex items-center gap-2.5 font-mono text-[11px] uppercase tracking-[0.22em] text-[#5BC0DE]">
+              <span className="h-1.5 w-1.5 rounded-full bg-[#D97706]" aria-hidden="true" />
               <span>Contact NORAM</span>
             </div>
-            <h1 className="max-w-3xl font-display text-4xl font-bold leading-[1.08] tracking-[-0.035em] text-[#F4F6FA] sm:text-6xl">
+            <h1 className="max-w-3xl font-display text-4xl font-bold leading-[1.08] tracking-[-0.035em] text-[#F4D6B0] sm:text-6xl">
               Let&apos;s Start a Conversation.
             </h1>
-            <p className="mt-6 max-w-2xl text-base leading-relaxed text-[#9AA3B5] sm:text-lg">
+            <p className="mt-6 max-w-2xl text-base leading-relaxed text-[#F4D6B0]/80 sm:text-lg">
               Tell us a little about your organization, your goals, or the challenge you&apos;re
               trying to solve. We&apos;ll use the information to understand your needs and
               determine how we may be able to help.
@@ -249,25 +249,25 @@ export function ContactPage() {
                         aria-live="polite"
                         className={`flex items-start gap-3 rounded-2xl border p-4 text-sm ${
                           submitStatus.type === 'success'
-                            ? 'border-[#78E2D0]/35 bg-[#78E2D0]/10 text-[#F4F6FA]'
-                            : 'border-red-400/35 bg-red-500/10 text-red-100'
+                            ? 'border-[#5BC0DE] bg-[#0B132B] text-[#F4D6B0]'
+                            : 'border-[#D97706] bg-[#0B132B] text-[#F4D6B0]'
                         }`}
                       >
                         {submitStatus.type === 'success' ? (
                           <CheckCircle2
-                            className="mt-0.5 h-5 w-5 shrink-0 text-[#78E2D0]"
+                            className="mt-0.5 h-5 w-5 shrink-0 text-[#5BC0DE]"
                             aria-hidden="true"
                           />
                         ) : (
                           <AlertCircle
-                            className="mt-0.5 h-5 w-5 shrink-0 text-red-300"
+                            className="mt-0.5 h-5 w-5 shrink-0 text-[#D97706]"
                             aria-hidden="true"
                           />
                         )}
                         <div>
                           <p className="font-medium">{submitStatus.message}</p>
                           {submitStatus.referenceId && (
-                            <p className="mt-1 font-mono text-xs text-[#78E2D0]">
+                            <p className="mt-1 font-mono text-xs text-[#5BC0DE]">
                               Reference ID: #NRM-{submitStatus.referenceId}
                             </p>
                           )}
@@ -279,9 +279,9 @@ export function ContactPage() {
                       <div>
                         <label
                           htmlFor="fullName"
-                          className="mb-2 block text-xs font-medium uppercase tracking-wider text-[#CBD5E1]"
+                          className="mb-2 block text-xs font-medium uppercase tracking-wider text-[#F4D6B0]"
                         >
-                          Full Name <span className="text-[#4F8CFF]">*</span>
+                          Full Name <span className="text-[#D97706]">*</span>
                         </label>
                         <input
                           id="fullName"
@@ -293,19 +293,19 @@ export function ContactPage() {
                           onChange={handleChange}
                           placeholder="Your full name"
                           aria-invalid={Boolean(errors.fullName)}
-                          className="w-full rounded-xl border border-white/12 bg-[#080A10] px-4 py-3 text-sm text-[#F4F6FA] placeholder-[#646D82] transition-colors focus:border-[#4F8CFF] focus:outline-none"
+                          className="w-full rounded-xl border border-[#3A506B] bg-[#0B132B] px-4 py-3 text-sm text-[#F4D6B0] placeholder-[#F4D6B0]/45 transition-colors focus:border-[#5BC0DE] focus:outline-none"
                         />
                         {errors.fullName && (
-                          <p className="mt-1.5 text-xs text-red-400">{errors.fullName}</p>
+                          <p className="mt-1.5 text-xs text-[#D97706]">{errors.fullName}</p>
                         )}
                       </div>
 
                       <div>
                         <label
                           htmlFor="email"
-                          className="mb-2 block text-xs font-medium uppercase tracking-wider text-[#CBD5E1]"
+                          className="mb-2 block text-xs font-medium uppercase tracking-wider text-[#F4D6B0]"
                         >
-                          Email Address <span className="text-[#4F8CFF]">*</span>
+                          Email Address <span className="text-[#D97706]">*</span>
                         </label>
                         <input
                           id="email"
@@ -317,10 +317,10 @@ export function ContactPage() {
                           onChange={handleChange}
                           placeholder="name@organization.com"
                           aria-invalid={Boolean(errors.email)}
-                          className="w-full rounded-xl border border-white/12 bg-[#080A10] px-4 py-3 text-sm text-[#F4F6FA] placeholder-[#646D82] transition-colors focus:border-[#4F8CFF] focus:outline-none"
+                          className="w-full rounded-xl border border-[#3A506B] bg-[#0B132B] px-4 py-3 text-sm text-[#F4D6B0] placeholder-[#F4D6B0]/45 transition-colors focus:border-[#5BC0DE] focus:outline-none"
                         />
                         {errors.email && (
-                          <p className="mt-1.5 text-xs text-red-400">{errors.email}</p>
+                          <p className="mt-1.5 text-xs text-[#D97706]">{errors.email}</p>
                         )}
                       </div>
                     </div>
@@ -329,9 +329,9 @@ export function ContactPage() {
                       <div>
                         <label
                           htmlFor="organization"
-                          className="mb-2 block text-xs font-medium uppercase tracking-wider text-[#CBD5E1]"
+                          className="mb-2 block text-xs font-medium uppercase tracking-wider text-[#F4D6B0]"
                         >
-                          Organization <span className="text-[#646D82]">(Optional)</span>
+                          Organization <span className="text-[#F4D6B0]/55">(Optional)</span>
                         </label>
                         <input
                           id="organization"
@@ -341,16 +341,16 @@ export function ContactPage() {
                           value={form.organization}
                           onChange={handleChange}
                           placeholder="Company or institution name"
-                          className="w-full rounded-xl border border-white/12 bg-[#080A10] px-4 py-3 text-sm text-[#F4F6FA] placeholder-[#646D82] transition-colors focus:border-[#4F8CFF] focus:outline-none"
+                          className="w-full rounded-xl border border-[#3A506B] bg-[#0B132B] px-4 py-3 text-sm text-[#F4D6B0] placeholder-[#F4D6B0]/45 transition-colors focus:border-[#5BC0DE] focus:outline-none"
                         />
                       </div>
 
                       <div>
                         <label
                           htmlFor="phone"
-                          className="mb-2 block text-xs font-medium uppercase tracking-wider text-[#CBD5E1]"
+                          className="mb-2 block text-xs font-medium uppercase tracking-wider text-[#F4D6B0]"
                         >
-                          Phone Number <span className="text-[#646D82]">(Optional)</span>
+                          Phone Number <span className="text-[#F4D6B0]/55">(Optional)</span>
                         </label>
                         <input
                           id="phone"
@@ -361,10 +361,10 @@ export function ContactPage() {
                           onChange={handleChange}
                           placeholder="+1 (555) 000-0000"
                           aria-invalid={Boolean(errors.phone)}
-                          className="w-full rounded-xl border border-white/12 bg-[#080A10] px-4 py-3 text-sm text-[#F4F6FA] placeholder-[#646D82] transition-colors focus:border-[#4F8CFF] focus:outline-none"
+                          className="w-full rounded-xl border border-[#3A506B] bg-[#0B132B] px-4 py-3 text-sm text-[#F4D6B0] placeholder-[#F4D6B0]/45 transition-colors focus:border-[#5BC0DE] focus:outline-none"
                         />
                         {errors.phone && (
-                          <p className="mt-1.5 text-xs text-red-400">{errors.phone}</p>
+                          <p className="mt-1.5 text-xs text-[#D97706]">{errors.phone}</p>
                         )}
                       </div>
                     </div>
@@ -373,9 +373,9 @@ export function ContactPage() {
                       <div>
                         <label
                           htmlFor="serviceOfInterest"
-                          className="mb-2 block text-xs font-medium uppercase tracking-wider text-[#CBD5E1]"
+                          className="mb-2 block text-xs font-medium uppercase tracking-wider text-[#F4D6B0]"
                         >
-                          Service of Interest <span className="text-[#4F8CFF]">*</span>
+                          Service of Interest <span className="text-[#D97706]">*</span>
                         </label>
                         <select
                           id="serviceOfInterest"
@@ -384,7 +384,7 @@ export function ContactPage() {
                           value={form.serviceOfInterest}
                           onChange={handleChange}
                           aria-invalid={Boolean(errors.serviceOfInterest)}
-                          className="w-full rounded-xl border border-white/12 bg-[#080A10] px-4 py-3 text-sm text-[#F4F6FA] transition-colors focus:border-[#4F8CFF] focus:outline-none"
+                          className="w-full rounded-xl border border-[#3A506B] bg-[#0B132B] px-4 py-3 text-sm text-[#F4D6B0] transition-colors focus:border-[#5BC0DE] focus:outline-none"
                         >
                           <option value="" disabled>
                             Select a service...
@@ -396,23 +396,23 @@ export function ContactPage() {
                           ))}
                         </select>
                         {errors.serviceOfInterest && (
-                          <p className="mt-1.5 text-xs text-red-400">{errors.serviceOfInterest}</p>
+                          <p className="mt-1.5 text-xs text-[#D97706]">{errors.serviceOfInterest}</p>
                         )}
                       </div>
 
                       <div>
                         <label
                           htmlFor="projectBudget"
-                          className="mb-2 block text-xs font-medium uppercase tracking-wider text-[#CBD5E1]"
+                          className="mb-2 block text-xs font-medium uppercase tracking-wider text-[#F4D6B0]"
                         >
-                          Project Budget <span className="text-[#646D82]">(Optional)</span>
+                          Project Budget <span className="text-[#F4D6B0]/55">(Optional)</span>
                         </label>
                         <select
                           id="projectBudget"
                           name="projectBudget"
                           value={form.projectBudget}
                           onChange={handleChange}
-                          className="w-full rounded-xl border border-white/12 bg-[#080A10] px-4 py-3 text-sm text-[#F4F6FA] transition-colors focus:border-[#4F8CFF] focus:outline-none"
+                          className="w-full rounded-xl border border-[#3A506B] bg-[#0B132B] px-4 py-3 text-sm text-[#F4D6B0] transition-colors focus:border-[#5BC0DE] focus:outline-none"
                         >
                           <option value="">Select estimated range...</option>
                           {BUDGET_OPTIONS.map((opt) => (
@@ -427,9 +427,9 @@ export function ContactPage() {
                     <div>
                       <label
                         htmlFor="projectDetails"
-                        className="mb-2 block text-xs font-medium uppercase tracking-wider text-[#CBD5E1]"
+                        className="mb-2 block text-xs font-medium uppercase tracking-wider text-[#F4D6B0]"
                       >
-                        Project Details <span className="text-[#4F8CFF]">*</span>
+                        Project Details <span className="text-[#D97706]">*</span>
                       </label>
                       <textarea
                         id="projectDetails"
@@ -440,16 +440,16 @@ export function ContactPage() {
                         onChange={handleChange}
                         placeholder="Describe your objectives, current system or challenge, and any relevant timeline considerations..."
                         aria-invalid={Boolean(errors.projectDetails)}
-                        className="w-full rounded-xl border border-white/12 bg-[#080A10] px-4 py-3 text-sm text-[#F4F6FA] placeholder-[#646D82] transition-colors focus:border-[#4F8CFF] focus:outline-none"
+                        className="w-full rounded-xl border border-[#3A506B] bg-[#0B132B] px-4 py-3 text-sm text-[#F4D6B0] placeholder-[#F4D6B0]/45 transition-colors focus:border-[#5BC0DE] focus:outline-none"
                       />
                       {errors.projectDetails && (
-                        <p className="mt-1.5 text-xs text-red-400">{errors.projectDetails}</p>
+                        <p className="mt-1.5 text-xs text-[#D97706]">{errors.projectDetails}</p>
                       )}
                     </div>
 
                     <div className="flex flex-col items-start justify-between gap-4 pt-2 sm:flex-row sm:items-center">
-                      <div className="flex items-center gap-2 text-xs text-[#646D82]">
-                        <ShieldCheck className="h-4 w-4 text-[#78E2D0]" aria-hidden="true" />
+                      <div className="flex items-center gap-2 text-xs text-[#F4D6B0]/70">
+                        <ShieldCheck className="h-4 w-4 text-[#5BC0DE]" aria-hidden="true" />
                         <span>Protected inquiry submission. Your details are kept confidential.</span>
                       </div>
 
@@ -479,23 +479,23 @@ export function ContactPage() {
             <div className="space-y-6 lg:col-span-4">
               <RevealBlock delay={0.08}>
                 <SpotlightCard className="p-6 sm:p-8">
-                  <span className="font-mono text-[10px] uppercase tracking-[0.22em] text-[#78A9FF]">
+                  <span className="font-mono text-[10px] uppercase tracking-[0.22em] text-[#5BC0DE]">
                     What Happens Next
                   </span>
-                  <h2 className="mt-3 font-display text-xl font-semibold text-[#F4F6FA]">
+                  <h2 className="mt-3 font-display text-xl font-semibold text-[#F4D6B0]">
                     Thoughtful Initial Review
                   </h2>
-                  <ol className="mt-5 space-y-4 text-sm text-[#9AA3B5]">
+                  <ol className="mt-5 space-y-4 text-sm text-[#F4D6B0]/80">
                     <li className="flex gap-3">
-                      <span className="font-mono text-xs text-[#78E2D0]">01</span>
+                      <span className="font-mono text-xs text-[#D97706]">01</span>
                       <span>We review your project context and identify key technical or design questions.</span>
                     </li>
                     <li className="flex gap-3">
-                      <span className="font-mono text-xs text-[#78E2D0]">02</span>
+                      <span className="font-mono text-xs text-[#D97706]">02</span>
                       <span>We follow up to schedule an exploratory conversation around your needs.</span>
                     </li>
                     <li className="flex gap-3">
-                      <span className="font-mono text-xs text-[#78E2D0]">03</span>
+                      <span className="font-mono text-xs text-[#D97706]">03</span>
                       <span>We outline a clear, practical recommendation and proposed scope.</span>
                     </li>
                   </ol>
@@ -505,30 +505,30 @@ export function ContactPage() {
               {/* Verified Contact Channels Card */}
               <RevealBlock delay={0.14}>
                 <SpotlightCard className="p-6 sm:p-8">
-                  <span className="font-mono text-[10px] uppercase tracking-[0.22em] text-[#78E2D0]">
+                  <span className="font-mono text-[10px] uppercase tracking-[0.22em] text-[#D97706]">
                     Direct Channels
                   </span>
-                  <h2 className="mt-3 font-display text-xl font-semibold text-[#F4F6FA]">
+                  <h2 className="mt-3 font-display text-xl font-semibold text-[#F4D6B0]">
                     {companyConfig.name}
                   </h2>
 
                   {hasDirectChannels ? (
-                    <div className="mt-5 space-y-4 text-sm text-[#CBD5E1]">
+                    <div className="mt-5 space-y-4 text-sm text-[#F4D6B0]">
                       {contact.email && (
                         <a
                           href={`mailto:${contact.email}`}
-                          className="flex items-center gap-3 rounded-xl border border-white/[0.07] bg-[#080A10] p-3.5 transition-colors hover:border-[#4F8CFF]/40"
+                          className="flex items-center gap-3 rounded-xl border border-[#3A506B] bg-[#0B132B] p-3.5 transition-colors hover:border-[#5BC0DE]"
                         >
-                          <Mail className="h-4 w-4 text-[#4F8CFF]" aria-hidden="true" />
+                          <Mail className="h-4 w-4 text-[#5BC0DE]" aria-hidden="true" />
                           <span>{contact.email}</span>
                         </a>
                       )}
                       {contact.phone && (
                         <a
                           href={`tel:${contact.phone.replace(/\s+/g, '')}`}
-                          className="flex items-center gap-3 rounded-xl border border-white/[0.07] bg-[#080A10] p-3.5 transition-colors hover:border-[#4F8CFF]/40"
+                          className="flex items-center gap-3 rounded-xl border border-[#3A506B] bg-[#0B132B] p-3.5 transition-colors hover:border-[#5BC0DE]"
                         >
-                          <Phone className="h-4 w-4 text-[#4F8CFF]" aria-hidden="true" />
+                          <Phone className="h-4 w-4 text-[#5BC0DE]" aria-hidden="true" />
                           <span>{contact.phone}</span>
                         </a>
                       )}
@@ -537,28 +537,28 @@ export function ContactPage() {
                           href={`https://wa.me/${contact.whatsappNumber}`}
                           target="_blank"
                           rel="noopener noreferrer"
-                          className="flex items-center gap-3 rounded-xl border border-white/[0.07] bg-[#080A10] p-3.5 transition-colors hover:border-[#78E2D0]/40"
+                          className="flex items-center gap-3 rounded-xl border border-[#3A506B] bg-[#0B132B] p-3.5 transition-colors hover:border-[#D97706]"
                         >
-                          <MessageSquare className="h-4 w-4 text-[#78E2D0]" aria-hidden="true" />
+                          <MessageSquare className="h-4 w-4 text-[#D97706]" aria-hidden="true" />
                           <span>WhatsApp Conversation</span>
                         </a>
                       )}
                       {contact.address && (
-                        <div className="flex items-start gap-3 rounded-xl border border-white/[0.07] bg-[#080A10] p-3.5">
-                          <MapPin className="mt-0.5 h-4 w-4 shrink-0 text-[#4F8CFF]" aria-hidden="true" />
+                        <div className="flex items-start gap-3 rounded-xl border border-[#3A506B] bg-[#0B132B] p-3.5">
+                          <MapPin className="mt-0.5 h-4 w-4 shrink-0 text-[#5BC0DE]" aria-hidden="true" />
                           <span>{contact.address}</span>
                         </div>
                       )}
                     </div>
                   ) : (
-                    <p className="mt-4 text-sm leading-relaxed text-[#9AA3B5]">
+                    <p className="mt-4 text-sm leading-relaxed text-[#F4D6B0]/80">
                       {contact.responseNote}
                     </p>
                   )}
 
                   {socialLinks.length > 0 && (
-                    <div className="mt-6 border-t border-white/[0.08] pt-5">
-                      <p className="font-mono text-[10px] uppercase tracking-[0.2em] text-[#646D82]">
+                    <div className="mt-6 border-t border-[#3A506B] pt-5">
+                      <p className="font-mono text-[10px] uppercase tracking-[0.2em] text-[#5BC0DE]">
                         Connect
                       </p>
                       <div className="mt-3 flex flex-wrap gap-2">
@@ -568,7 +568,7 @@ export function ContactPage() {
                             href={social.href}
                             target="_blank"
                             rel="noopener noreferrer"
-                            className="rounded-full border border-white/12 bg-white/[0.04] px-3.5 py-1.5 text-xs text-[#F4F6FA] hover:border-[#4F8CFF]/50"
+                            className="rounded-full border border-[#3A506B] bg-[#0B132B] px-3.5 py-1.5 text-xs text-[#F4D6B0] hover:border-[#5BC0DE]"
                           >
                             {social.label}
                           </a>

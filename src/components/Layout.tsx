@@ -61,10 +61,10 @@ export function Layout({ children }: LayoutProps) {
   }, [pathname, hash, prefersReducedMotion]);
 
   return (
-    <div className="relative flex min-h-screen flex-col bg-[#06070A] text-[#F4F6FA]">
+    <div className="relative flex min-h-screen flex-col bg-[#0B132B] text-[#F4D6B0]">
       <a
         href="#main-content"
-        className="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[90] focus:rounded-full focus:bg-[#F4F6FA] focus:px-4 focus:py-2 focus:text-sm focus:font-semibold focus:text-[#06070A]"
+        className="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[90] focus:rounded-full focus:bg-[#D97706] focus:px-4 focus:py-2 focus:text-sm focus:font-semibold focus:text-[#0B132B]"
       >
         Skip to main content
       </a>

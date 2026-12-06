@@ -22,14 +22,14 @@ export function ServicesPage() {
 
         <div className="relative z-10 mx-auto max-w-7xl px-5 sm:px-8">
           <RevealBlock>
-            <div className="mb-5 inline-flex items-center gap-2.5 font-mono text-[11px] uppercase tracking-[0.22em] text-[#78A9FF]">
-              <span className="h-1.5 w-1.5 rounded-full bg-[#78E2D0]" aria-hidden="true" />
+            <div className="mb-5 inline-flex items-center gap-2.5 font-mono text-[11px] uppercase tracking-[0.22em] text-[#5BC0DE]">
+              <span className="h-1.5 w-1.5 rounded-full bg-[#D97706]" aria-hidden="true" />
               <span>Capabilities &amp; Services</span>
             </div>
-            <h1 className="max-w-4xl font-display text-4xl font-bold leading-[1.08] tracking-[-0.035em] text-[#F4F6FA] sm:text-6xl">
+            <h1 className="max-w-4xl font-display text-4xl font-bold leading-[1.08] tracking-[-0.035em] text-[#F4D6B0] sm:text-6xl">
               Technology Solutions. Designed Around Your Ambition.
             </h1>
-            <p className="mt-6 max-w-2xl text-base leading-relaxed text-[#9AA3B5] sm:text-lg">
+            <p className="mt-6 max-w-2xl text-base leading-relaxed text-[#F4D6B0]/80 sm:text-lg">
               Six focused practices uniting software engineering, thoughtful design, artificial
               intelligence, security, cloud infrastructure, and brand identity.
             </p>
@@ -47,20 +47,20 @@ export function ServicesPage() {
                   <div className="lg:col-span-5 flex flex-col justify-between">
                     <div>
                       <div className="flex items-center gap-3">
-                        <span className="font-mono text-xs font-medium tracking-[0.2em] text-[#78E2D0]">
+                        <span className="font-mono text-xs font-medium tracking-[0.2em] text-[#D97706]">
                           {service.number}
                         </span>
-                        <span className="h-px w-8 bg-white/15" aria-hidden="true" />
-                        <span className="font-mono text-[11px] uppercase tracking-[0.18em] text-[#646D82]">
+                        <span className="h-px w-8 bg-[#3A506B]" aria-hidden="true" />
+                        <span className="font-mono text-[11px] uppercase tracking-[0.18em] text-[#5BC0DE]">
                           {service.shortTitle}
                         </span>
                       </div>
 
-                      <h2 className="mt-4 font-display text-2xl font-semibold leading-snug text-[#F4F6FA] sm:text-3xl">
+                      <h2 className="mt-4 font-display text-2xl font-semibold leading-snug text-[#F4D6B0] sm:text-3xl">
                         {service.title}
                       </h2>
 
-                      <p className="mt-3 text-sm leading-relaxed text-[#9AA3B5] sm:text-base">
+                      <p className="mt-3 text-sm leading-relaxed text-[#F4D6B0]/80 sm:text-base">
                         {service.overview[0]}
                       </p>
                     </div>
@@ -73,14 +73,14 @@ export function ServicesPage() {
                   <div className="flex flex-col justify-between lg:col-span-7">
                     <div className="grid grid-cols-1 gap-8 sm:grid-cols-2">
                       <div>
-                        <h3 className="font-mono text-[11px] uppercase tracking-[0.2em] text-[#78A9FF]">
+                        <h3 className="font-mono text-[11px] uppercase tracking-[0.2em] text-[#5BC0DE]">
                           Core Capabilities
                         </h3>
                         <ul className="mt-4 space-y-2.5">
                           {service.capabilities.map((cap) => (
-                            <li key={cap} className="flex items-start gap-2.5 text-sm text-[#CBD5E1]">
+                            <li key={cap} className="flex items-start gap-2.5 text-sm text-[#F4D6B0]/90">
                               <CheckCircle2
-                                className="mt-0.5 h-4 w-4 shrink-0 text-[#4F8CFF]"
+                                className="mt-0.5 h-4 w-4 shrink-0 text-[#5BC0DE]"
                                 aria-hidden="true"
                               />
                               <span>{cap}</span>
@@ -90,14 +90,14 @@ export function ServicesPage() {
                       </div>
 
                       <div>
-                        <h3 className="font-mono text-[11px] uppercase tracking-[0.2em] text-[#78A9FF]">
+                        <h3 className="font-mono text-[11px] uppercase tracking-[0.2em] text-[#5BC0DE]">
                           Challenges Addressed
                         </h3>
                         <ul className="mt-4 space-y-2.5">
                           {service.problemsSolved.map((problem) => (
-                            <li key={problem} className="flex items-start gap-2.5 text-sm text-[#9AA3B5]">
+                            <li key={problem} className="flex items-start gap-2.5 text-sm text-[#F4D6B0]/80">
                               <span
-                                className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-[#78E2D0]"
+                                className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-[#D97706]"
                                 aria-hidden="true"
                               />
                               <span>{problem}</span>
@@ -105,14 +105,14 @@ export function ServicesPage() {
                           ))}
                         </ul>
 
-                        <h3 className="mt-7 font-mono text-[11px] uppercase tracking-[0.2em] text-[#78A9FF]">
+                        <h3 className="mt-7 font-mono text-[11px] uppercase tracking-[0.2em] text-[#5BC0DE]">
                           Typical Use Cases
                         </h3>
                         <div className="mt-3 flex flex-wrap gap-2">
                           {service.useCases.map((uc) => (
                             <span
                               key={uc.title}
-                              className="rounded-lg border border-white/10 bg-white/[0.03] px-2.5 py-1 text-xs text-[#CBD5E1]"
+                              className="rounded-lg border border-[#3A506B] bg-[#0B132B] px-2.5 py-1 text-xs text-[#F4D6B0]/90"
                             >
                               {uc.title}
                             </span>
@@ -121,7 +121,7 @@ export function ServicesPage() {
                       </div>
                     </div>
 
-                    <div className="mt-8 flex flex-wrap items-center gap-4 border-t border-white/[0.08] pt-6">
+                    <div className="mt-8 flex flex-wrap items-center gap-4 border-t border-[#3A506B] pt-6">
                       <MagneticButton to={service.path} variant="primary" size="md">
                         Explore {service.shortTitle}
                       </MagneticButton>

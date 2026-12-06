@@ -14,21 +14,21 @@ export function PrivacyPage() {
       <section className="relative pb-24 pt-36 sm:pt-44">
         <div className="mx-auto max-w-4xl px-5 sm:px-8">
           <RevealBlock>
-            <div className="mb-4 inline-flex items-center gap-2.5 font-mono text-[11px] uppercase tracking-[0.22em] text-[#78A9FF]">
-              <span className="h-1.5 w-1.5 rounded-full bg-[#78E2D0]" aria-hidden="true" />
+            <div className="mb-4 inline-flex items-center gap-2.5 font-mono text-[11px] uppercase tracking-[0.22em] text-[#5BC0DE]">
+              <span className="h-1.5 w-1.5 rounded-full bg-[#D97706]" aria-hidden="true" />
               <span>Legal</span>
             </div>
-            <h1 className="font-display text-4xl font-bold tracking-[-0.03em] text-[#F4F6FA] sm:text-5xl">
+            <h1 className="font-display text-4xl font-bold tracking-[-0.03em] text-[#F4D6B0] sm:text-5xl">
               Privacy Policy
             </h1>
-            <p className="mt-4 text-sm text-[#646D82]">
+            <p className="mt-4 text-sm text-[#5BC0DE]">
               {companyConfig.name}
             </p>
           </RevealBlock>
 
-          <RevealBlock delay={0.08} className="mt-12 space-y-8 text-sm leading-relaxed text-[#9AA3B5] sm:text-base">
+          <RevealBlock delay={0.08} className="mt-12 space-y-8 text-sm leading-relaxed text-[#F4D6B0]/80 sm:text-base">
             <section className="space-y-3">
-              <h2 className="font-display text-xl font-semibold text-[#F4F6FA]">
+              <h2 className="font-display text-xl font-semibold text-[#F4D6B0]">
                 1. Information We Collect
               </h2>
               <p>
@@ -39,7 +39,7 @@ export function PrivacyPage() {
             </section>
 
             <section className="space-y-3">
-              <h2 className="font-display text-xl font-semibold text-[#F4F6FA]">
+              <h2 className="font-display text-xl font-semibold text-[#F4D6B0]">
                 2. How We Use Information
               </h2>
               <p>
@@ -50,7 +50,7 @@ export function PrivacyPage() {
             </section>
 
             <section className="space-y-3">
-              <h2 className="font-display text-xl font-semibold text-[#F4F6FA]">
+              <h2 className="font-display text-xl font-semibold text-[#F4D6B0]">
                 3. Security and Retention
               </h2>
               <p>
@@ -62,7 +62,7 @@ export function PrivacyPage() {
             </section>
 
             <section className="space-y-3">
-              <h2 className="font-display text-xl font-semibold text-[#F4F6FA]">
+              <h2 className="font-display text-xl font-semibold text-[#F4D6B0]">
                 4. Your Choices &amp; Requests
               </h2>
               <p>
