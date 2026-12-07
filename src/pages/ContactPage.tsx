@@ -13,8 +13,9 @@ import {
 import { SeoHead } from '@/components/SeoHead';
 import { RevealBlock, SpotlightCard } from '@/components/MotionPrimitives';
 import { MagneticButton } from '@/components/MagneticButton';
-import { buildApiUrl } from '@/config/api';
 import { companyConfig } from '@/config/company';
+
+const FORMSPREE_ENDPOINT = 'https://formspree.io/f/mjyrvqln';
 
 const SERVICE_OPTIONS = [
   'Software & Application Development',
@@ -131,21 +132,44 @@ export function ContactPage() {
       return;
     }
 
+    if (form.noramHpCheck.trim().length > 0) {
+      setSubmitStatus({
+        type: 'error',
+        message: 'Unable to process this request.',
+      });
+      return;
+    }
+
     setSubmitting(true);
     setErrors({});
 
+    const trimmedEmail = form.email.trim();
+
     try {
-      const response = await fetch(buildApiUrl('/api/contact'), {
+      const response = await fetch(FORMSPREE_ENDPOINT, {
         method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify(form),
+        headers: {
+          'Content-Type': 'application/json',
+          Accept: 'application/json',
+        },
+        body: JSON.stringify({
+          fullName: form.fullName.trim(),
+          email: trimmedEmail,
+          organization: form.organization.trim() || 'Not provided',
+          phone: form.phone.trim() || 'Not provided',
+          serviceOfInterest: form.serviceOfInterest,
+          projectBudget: form.projectBudget || 'Not specified',
+          projectDetails: form.projectDetails.trim(),
+          _replyto: trimmedEmail,
+          _subject: 'New Project Inquiry — NORAM DIGITAL SOLUTIONS',
+          _gotcha: form.noramHpCheck,
+        }),
       });
 
       let payload: {
         ok?: boolean;
-        id?: number;
-        message?: string;
-        errors?: FieldErrors;
+        error?: string;
+        errors?: Array<{ field?: string; message?: string }> | FieldErrors;
       } = {};
       try {
         payload = await response.json();
@@ -153,14 +177,31 @@ export function ContactPage() {
         payload = {};
       }
 
-      if (!response.ok || !payload.ok) {
-        if (payload.errors) {
+      if (!response.ok || payload.ok === false) {
+        if (Array.isArray(payload.errors)) {
+          const mappedErrors: FieldErrors = {};
+          for (const item of payload.errors) {
+            if (
+              item.field &&
+              item.message &&
+              ['fullName', 'email', 'phone', 'serviceOfInterest', 'projectDetails'].includes(
+                item.field
+              )
+            ) {
+              mappedErrors[item.field as keyof FieldErrors] = item.message;
+            }
+          }
+          if (Object.keys(mappedErrors).length > 0) {
+            setErrors(mappedErrors);
+          }
+        } else if (payload.errors && typeof payload.errors === 'object') {
           setErrors(payload.errors);
         }
+
         setSubmitStatus({
           type: 'error',
           message:
-            payload.message ||
+            payload.error ||
             "We couldn't deliver your inquiry right now. Please try again in a moment.",
         });
         return;
@@ -169,9 +210,7 @@ export function ContactPage() {
       setSubmitStatus({
         type: 'success',
         message:
-          payload.message ||
           "Thank you for contacting NORAM DIGITAL SOLUTIONS. Your project inquiry has been successfully submitted. We'll be in touch soon.",
-        referenceId: payload.id,
       });
 
       setForm({
