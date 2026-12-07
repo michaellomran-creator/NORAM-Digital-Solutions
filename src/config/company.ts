@@ -46,7 +46,7 @@ export const companyConfig: CompanyConfig = {
     'We design, develop, and deliver intelligent digital experiences, software solutions, and technology services that help businesses solve complex problems and move forward with confidence.',
   siteUrl: 'https://noramdigital.com',
   contact: {
-    email: null, // Editable placeholder: replace null with verified email e.g. 'contact@noramdigital.com'
+    email: 'noramdigitalsolutions@gmail.com',
     phone: null, // Editable placeholder: replace null with verified phone number
     whatsappNumber: null, // Editable placeholder: replace null with verified WhatsApp digits e.g. '15550199999'
     address: null, // Editable placeholder: replace null with verified office address

@@ -42,7 +42,7 @@ interface FormState {
   serviceOfInterest: string;
   projectBudget: string;
   projectDetails: string;
-  website: string; // Honeypot field
+  noramHpCheck: string; // Honeypot field
 }
 
 interface FieldErrors {
@@ -71,7 +71,7 @@ export function ContactPage() {
     serviceOfInterest: matchedService || '',
     projectBudget: '',
     projectDetails: '',
-    website: '',
+    noramHpCheck: '',
   });
 
   const [errors, setErrors] = useState<FieldErrors>({});
@@ -140,7 +140,17 @@ export function ContactPage() {
         body: JSON.stringify(form),
       });
 
-      const payload = await response.json();
+      let payload: {
+        ok?: boolean;
+        id?: number;
+        message?: string;
+        errors?: FieldErrors;
+      } = {};
+      try {
+        payload = await response.json();
+      } catch {
+        payload = {};
+      }
 
       if (!response.ok || !payload.ok) {
         if (payload.errors) {
@@ -150,7 +160,7 @@ export function ContactPage() {
           type: 'error',
           message:
             payload.message ||
-            'Unable to submit your inquiry right now. Please check your entries and try again.',
+            "We couldn't deliver your inquiry right now. Please try again in a moment.",
         });
         return;
       }
@@ -159,7 +169,7 @@ export function ContactPage() {
         type: 'success',
         message:
           payload.message ||
-          'Thank you. Your inquiry has been received and our team will follow up shortly.',
+          "Thank you for contacting NORAM DIGITAL SOLUTIONS. Your project inquiry has been successfully submitted. We'll be in touch soon.",
         referenceId: payload.id,
       });
 
@@ -171,13 +181,13 @@ export function ContactPage() {
         serviceOfInterest: '',
         projectBudget: '',
         projectDetails: '',
-        website: '',
+        noramHpCheck: '',
       });
     } catch {
       setSubmitStatus({
         type: 'error',
         message:
-          'A network error prevented your submission from reaching our server. Please check your connection and try again.',
+          "We couldn't deliver your inquiry right now. Please try again in a moment.",
       });
     } finally {
       setSubmitting(false);
@@ -231,14 +241,17 @@ export function ContactPage() {
                   <form onSubmit={handleSubmit} noValidate className="space-y-6">
                     {/* Honeypot field for automated spam filtering */}
                     <div className="sr-only" aria-hidden="true">
-                      <label htmlFor="website">Website</label>
+                      <label htmlFor="noram_hp_check">Leave this field empty</label>
                       <input
-                        id="website"
-                        name="website"
+                        id="noram_hp_check"
+                        name="noramHpCheck"
                         type="text"
                         tabIndex={-1}
-                        autoComplete="off"
-                        value={form.website}
+                        autoComplete="new-password"
+                        data-lpignore="true"
+                        data-1p-ignore="true"
+                        data-form-type="other"
+                        value={form.noramHpCheck}
                         onChange={handleChange}
                       />
                     </div>
