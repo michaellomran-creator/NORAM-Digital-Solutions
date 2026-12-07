@@ -5,7 +5,13 @@ import path from 'node:path';
 export function createInquiryStore(customDbPath) {
   const dbPath =
     customDbPath || process.env.DB_PATH || path.resolve(process.cwd(), 'data', 'noram.db');
-  fs.mkdirSync(path.dirname(dbPath), { recursive: true });
+  const dbDir = path.dirname(dbPath);
+  fs.mkdirSync(dbDir, { recursive: true });
+  try {
+    fs.accessSync(dbDir, fs.constants.W_OK);
+  } catch {
+    throw new Error(`SQLite database directory is not writable: ${dbDir}`);
+  }
 
   const db = new DatabaseSync(dbPath);
 

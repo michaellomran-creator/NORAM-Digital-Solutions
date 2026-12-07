@@ -22,6 +22,28 @@ const SUCCESS_MESSAGE =
 const DELIVERY_FAILURE_MESSAGE =
   "We couldn't deliver your inquiry right now. Please try again in a moment.";
 
+const DEFAULT_ALLOWED_ORIGINS = [
+  'https://noramdigitalsolutions.vercel.app',
+  'http://localhost:5173',
+  'http://127.0.0.1:5173',
+];
+
+export function resolveAllowedOrigins(env = process.env) {
+  const raw = (env.ALLOWED_ORIGINS || '').trim();
+  const candidates = raw
+    ? raw.split(',')
+    : DEFAULT_ALLOWED_ORIGINS;
+
+  const allowed = new Set();
+  for (const item of candidates) {
+    const normalized = item.trim().replace(/\/+$/, '');
+    if (normalized && normalized !== '*') {
+      allowed.add(normalized);
+    }
+  }
+  return allowed;
+}
+
 function hashIp(ip) {
   return crypto.createHash('sha256').update(String(ip || 'unknown')).digest('hex').slice(0, 16);
 }
@@ -29,6 +51,7 @@ function hashIp(ip) {
 export function createApp({
   store = createInquiryStore(),
   emailSender = sendInquiryEmail,
+  allowedOrigins = resolveAllowedOrigins(),
   rateLimitMax = 5,
   rateWindowMs = 15 * 60 * 1000,
 } = {}) {
@@ -47,13 +70,36 @@ export function createApp({
     return false;
   }
 
+  app.set('trust proxy', 1);
   app.disable('x-powered-by');
   app.use(express.json({ limit: '32kb' }));
 
-  app.use((_req, res, next) => {
+  app.use((req, res, next) => {
     res.setHeader('X-Content-Type-Options', 'nosniff');
     res.setHeader('X-Frame-Options', 'SAMEORIGIN');
     res.setHeader('Referrer-Policy', 'strict-origin-when-cross-origin');
+
+    const rawOrigin = req.headers.origin;
+    if (rawOrigin) {
+      const normalizedOrigin = String(rawOrigin).trim().replace(/\/+$/, '');
+      if (allowedOrigins.has(normalizedOrigin)) {
+        res.setHeader('Access-Control-Allow-Origin', normalizedOrigin);
+        res.setHeader('Vary', 'Origin');
+        res.setHeader('Access-Control-Allow-Methods', 'GET, POST, OPTIONS');
+        res.setHeader('Access-Control-Allow-Headers', 'Content-Type');
+        res.setHeader('Access-Control-Max-Age', '86400');
+
+        if (req.method === 'OPTIONS') {
+          return res.status(204).end();
+        }
+      } else if (req.method === 'OPTIONS' || req.path.startsWith('/api/')) {
+        return res.status(403).json({
+          ok: false,
+          message: 'Origin not allowed.',
+        });
+      }
+    }
+
     next();
   });
 

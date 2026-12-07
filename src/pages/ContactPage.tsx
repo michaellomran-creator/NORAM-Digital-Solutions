@@ -13,6 +13,7 @@ import {
 import { SeoHead } from '@/components/SeoHead';
 import { RevealBlock, SpotlightCard } from '@/components/MotionPrimitives';
 import { MagneticButton } from '@/components/MagneticButton';
+import { buildApiUrl } from '@/config/api';
 import { companyConfig } from '@/config/company';
 
 const SERVICE_OPTIONS = [
@@ -134,7 +135,7 @@ export function ContactPage() {
     setErrors({});
 
     try {
-      const response = await fetch('/api/contact', {
+      const response = await fetch(buildApiUrl('/api/contact'), {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify(form),
